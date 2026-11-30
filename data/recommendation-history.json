@@ -1,7 +1,343 @@
 {
-  "updatedAt": "2026-11-29T01:49:23.153Z",
+  "updatedAt": "2026-11-30T02:24:17.506Z",
   "maxItems": 1000,
   "items": [
+    {
+      "id": "2026-11-30-ai-1-4 openai engineers and a product lea",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 1,
+      "title": "4 OpenAI engineers and a product leader reveal how to get hired in the new ...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Business Insider",
+      "links": [
+        {
+          "label": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFBldmtnb21TTF9OWUgzUnZGZHRuTFdiR1FOQkV5VGlLZ3BzS0lVcTIxT1c2cGFlMV9Na0xxakZ0cXI0QzhXZHhha1JLZVA5Wm1iWnZYSzNOYkJnUkdYcjY0ZjhmVndxWnFRcnZveGNOUG5tS2RBTjRubFRmUjZkNDFUa0J3V0g2M2RCMDVn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-2-mythos changes the clock what anthro",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 2,
+      "title": "Mythos changes the clock: What Anthropic’s cyber-capable AI models mean for...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Industrial Cyber",
+      "links": [
+        {
+          "label": "Industrial Cyber",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZU0wUUtOY0pVT0pfYzJGaE1pY003d3NrYzdjaHY3T2dzQkRXeXB4cnJPemstN3RyLXZBSnUxb2hfMTVxeUg0SDVNTEp2dlJ0dXVZM2gxdEFUQndqR2E4RTlQZ1NZU1M5cUlZbGREMDhPcDZfcDJWMklCcUMyeEN1bTNuSkJzN0NKRG90RC13dTZEMzFObk0weTBHN0UtQUR3NGE3QVpwQWVXUjJlbFJXVVd6Z3FpTWhpeHlxdVl5bG1nTVl2Tlh4cFhmeGdoQzFzeTJyRnNXbXJmWXhDRk84?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-3-anthropic s brand investment why ai ",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 3,
+      "title": "Anthropic’s brand investment—why AI companies need more than better models",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Ad Age",
+      "links": [
+        {
+          "label": "Ad Age",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSl9heUk0UWljUXl2WTBhMVZZblI3S2ZDa3Jmd3pvcUNvSG4yR256VXEwRWtNNmIzSTY3eExOOUl3OFBhRjNxcVk1Z2xnMjBIV1NnUkFFMjNLLTFUUTROa1hrWFVVRVN4V3FxTHlKalZqMTZkUi01SDFYeWYzbGRTVTRZYXBVd2wtVm9KZFlsWGc1UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-4-your content workflow gets a 65 earl",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 4,
+      "title": "Your content workflow gets a $65 early Black Friday lifetime upgrade — Chat...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Mashable",
+      "links": [
+        {
+          "label": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMTlwSEVWSU01eGNERGpTR05GSUprT0lkbFB2UUFOY29RTzNEVzJ4a0ZNbXVYZktmUjdvQWk5VkYtR0dxVkM3dlFvVTFlVVN4MS1wYmhlNmxndUc0Rm5hWW5MTDR4RmRVazlITHBTYkYyRDQ1THEzak93T1ZyQUhkVDlGZmt4NTJVT05BTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-5-openai says heavy chatgpt users may ",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 5,
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "TechCrunch",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQWZET3dOcDNPZ1c3bnhSaGh6SkdXeGItdEl0dUNmbzVVZlhhSV8wZ1p0OTN5RDlfUXRZV3NMSXNnV2FxYXdVRWY5UnJZZ2FxbkVXNlFkWFFabHNfRTl2ZXJ5ZFVRd0prUkE0OFRYYktyVGNBemZkSGJZbXUzOVljaEtBdEhIT2Vydkhab2h1cFc0NDJyNVZMb29BQ3U2bUh3N2NETVpyenBmVVpRclBCWnpscjUwUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-6-new gemini privacy setting lets you ",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 6,
+      "title": "New Gemini Privacy Setting Lets You Keep Chats Without AI Training",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "The Mac Observer",
+      "links": [
+        {
+          "label": "The Mac Observer",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEdIVEV1Y0xubk1kdWpCWGJDSGpFeEZxZHdEcWw4V2hjajB5QkFjZFZfWmJVOTlRYnMxZDVaY2hMRGdFWk9oS0dQUGVqT2xZRnRNcXIxaFQyRlVWeHpKV2dUa0xxQ2x3bVA1bHJFYW1CVldqTjdzTDZuVDFMRXJRTFVzY0xQZGxyX0lKTFo0VENBOGJGWWFrNUFmTUd1aVNwNGc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-7-anthropic stock dips gemini gets 32 ",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 7,
+      "title": "Anthropic Stock Dips, Gemini Gets 32% Cheaper: DesignRush AI Roundup",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "DesignRush",
+      "links": [
+        {
+          "label": "DesignRush",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0VRWTVucEM0aGNJNFRsUTIzRVItTHhsVWlXcE1tYmtNaUZkRDcyR2RIVUk2bUttUFVJclJ1cjItbDFJbHhFa1NCVGJxZHB3TVZ2bnF2ZzFiMDBjckhhcXNYN1pKMDB3UnNWTjR3NTE3bHltRXlxRnhPRTJXaWxKaG56UllhcnlzQ2c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-8-best ai image generators of 2026 the",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 8,
+      "title": "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Ti...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "CNET",
+      "links": [
+        {
+          "label": "CNET",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZNWxfdUZFQ1lfVF93UUVIYlVucmJoMWRpQUw4Mm1mazFUM24tRVk0S0pfUkg3SDd0T0ZvYjZ1UlJkWGUyNGk5OGJhM2JLNjZENy04OGpoQXVKT1BZbmdVZ3F5c2hIQ1ZNb3VGTnZMRXlTYUREblRfcEc2LWw1QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-9-anthropic expands availability of ai",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 9,
+      "title": "Anthropic Expands Availability of AI Safety Monitoring With Zero Data Reten...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "RamaOnHealthcare",
+      "links": [
+        {
+          "label": "RamaOnHealthcare",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbFdpVUdqcWhKcXd6RUFTTzBranJVVElINDE3NHkzYm9DVU1iMUJQenlPVFFvZnY0WE5WMDFJNDI2N1d1VEk4NXFHSVlzc3AzRWlDb1hkX0N6cDNwejZjY2lvTmV1V0VESGdIcmVldW0yX2VNak5MY1B0bG16X3NsRlZsSVNkRG5CYzdZZUI5QTlWdTc1cGdUVG9WVEY4OUdiWkxPemdEZ0lzTW83NXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-10-vogue business ai tracker",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 10,
+      "title": "Vogue Business AI Tracker",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Vogue",
+      "links": [
+        {
+          "label": "Vogue",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZjdHNXA5d2R6TzFwTW9Ib3dIX0IyUWprZ1QzSWtnSmdZVms3aENwcTJkaHJxOEVDWUNkX3NZX2pDbkNUa1F1Ui1sZHlJUDgzR185TmhLVElfX3hzUFlBMnp2eHpPQkgzcU9rVkhaUExBY0doaHNn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-11-openai begins limited customer trial",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 11,
+      "title": "OpenAI Begins Limited Customer Trials of Alpha Private Inference",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Unite.AI",
+      "links": [
+        {
+          "label": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTFU4QWJGOFB1b3RjaU9iSklpcUhheHZLaXdKRkFfbTFVRXU2ZUFWeHd3aWdMMjVvNFBLaVlyOU1FRF9KYWphYjR1dURSNGF1aF96TG9HZU96aTNfQTNpcVh2U25CdW0yV2RqaEhRMFlRRFNHd1dZUDlQVXd4emYwRW4ySXVJMktjTkZ4TEdBZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ai-12-best ai video generators of 2026 we ",
+      "date": "2026-11-30",
+      "type": "ai",
+      "number": 12,
+      "title": "Best AI Video Generators of 2026: We Tested All the Latest Models and Found...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "CNET",
+      "links": [
+        {
+          "label": "CNET",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vcDI4MU1MSHFzME9mSXo3aG02am9ELUJKWFFrc1lucllaN3BwdXV0ZG9pZzBCSF9RN1hmR2tQZDZ3Z3JjclU1NUZoX05KNUhRTWRqMllxcDZZZ2VlcFFxc3RJVGNxTzM1b2xGcWl3Q1ZrQmYxUXhkaHNJUzdrUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-video-1-i would love to discover attila s gr",
+      "date": "2026-11-30",
+      "type": "video",
+      "number": 1,
+      "title": "'I would love to discover Attila's grave': Live Science readers weigh in on...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Live Science",
+      "links": [
+        {
+          "label": "Live Science",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbkRGbE1kb3Q1d0JhUFFDR2YtTjktUzVhYWRBVHBQbkhrYXFWYjRpLVhqVl9ITE83WmtlWkZGUHVwdUktWk56QWVQWWVIQ0pXX2pEV1IwVWxZTjJNX1FGN184YkkyamJsMV9JclVmcVhUOFVVTWxMRndKZGMyZUk3ZmtnbldKT2k1UE9fekVSck1nZVBDSTB2dzM2THBVN2ZBcy1ibVljOUE3TThkaFViNVRXSU5LdjA4X3JTaXVyMFZySGJsRmZkRlV6c3ExNU9sdFlscU9nVU9TUERuX3NJSWdQVW1oaEZZYzdMTkR3bGozZjhUZ19zaTVYbDc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-video-2-mystery of alexander the great s tom",
+      "date": "2026-11-30",
+      "type": "video",
+      "number": 2,
+      "title": "Mystery of Alexander the Great's tomb may finally be solved after major dis...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Metro.co.uk",
+      "links": [
+        {
+          "label": "Metro.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOREZfOUFDU0pGVWg0d3pLNllHNXBMU0I0MGJ3dnVUd0VidjFIT3RMRl9KTm1IUXB6Q3NGOXloalpsMV84YndZdmhjSG1IMktrNlBHN3lNSlgyQThYT25PWTJPdDRyOV9kU0gwV1JnNkt0OGxMc2czYXMxYWdvT09JN3RQQTd1amVuUEZFem5NWks2SWlVVzloQzJxdmdKUnRsVVdoM2ctaEXSAa4BQVVfeXFMT212RURpSkJDanJxTTJTOXFSV3dxendwUGhRMEFtSTE4X3gtSU5Da3A2b3FiM0c1SGYtcHI0eklRQ01kdGJxSGt3RU5EWnJqRDRoYlNXbFdiX3JIRlI0UW5GUGtCWEt3dTRQc3R2anFVcVIwZGhhSVBtRXVpZkF6YkRKNFBOdnM3SENuT2xNS3lhWmF4Y0ZuXzBlN2NSVVdLNy00V2cwQ2NsRkxHeUFn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-video-3-in texas archaeologists have discove",
+      "date": "2026-11-30",
+      "type": "video",
+      "number": 3,
+      "title": "In Texas, archaeologists have discovered a mass bison-hunting site that is ...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Українські Національні Новини (УНН)",
+      "links": [
+        {
+          "label": "Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZmE5ZGhlWDZqN2RzZ2o5bVMzUzEya0t4aElPdGhxd3pnbjQwM3VPX01kLTRUNUVVTFowVS1qNUJFZnl2eUxXZUFjYmlhSDY1akliUi1ERHZlM2c0TG1Mc2YtdzB2XzJvZmYydkpUQm5fU19ReVZNS1N5RGI5SXlwaS1lOEZLNGstUV9NMUJQUmVIdmt6NmZNTkgzcDNyNE5relNoLWt6eFFsbkIyXzE5bm1OMHl1UlRIQkNYeThyeExCNWVHRHRtUE8welFwYnZnZWs4QW5n0gHUAUFVX3lxTE8zcXVZMFhoc0pNdGdNV214VGVkS3U2aXpWMUFYbnJjTWV3UDFSRFY3NXdvMkU0cnF1NHdVSjZsZi1Eb2hBQzBQVFlhei1NQmZ2Nmh1SjhEVFVSbFI4ZEkyNy1JRFlfS2dBZjRiSTJpa0V4aVpyR2g1alBsRm1FR0RBQW96RU1kOC1WNFRUSnBRTklFOEtXVFpCZjBOalJPZVZWX0NuY3JGTW1WMXV5ZGRFRHZGRTlpdEVsTV9qa0FUdkwwa2VoWVhHQnpjNlNZTHZvMkd1?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-video-4-archaeologist kathleen martinez beli",
+      "date": "2026-11-30",
+      "type": "video",
+      "number": 4,
+      "title": "Archaeologist Kathleen Martinez believes Cleopatra was buried near Alexandr...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Futura, le média qui explore le monde",
+      "links": [
+        {
+          "label": "Futura, le média qui explore le monde",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNWGFaTzlSZDhxbDhuUFctME1HZlVlWEVCamlDN3JlVGZHV3pNdG9RRjZVQ25qUzNTMEdfYVNVOXZUcWl3TE03N3pxdkZBb19SbjFjQ3dNOFBhNHRvcGlPQ2J0TjUweUtaNzN2X000MFhLcWpQc2N1aXZXQTM4M29VRkFYSzA2SmotNVlkbG9aSENaR3hhLTVHV0tieFVrRnpaenpNYTJFOTlXSWtmR2NCVUFOdGcwOHFtVDFzUlFzRGI5VWNsV0prRG0yUURaaEllcE9LTkNfaXI3Q1pBaUtYZmR5bmNqOHVDSGUtVDBYSXZ6S3A3enJhVGxUcXE5NjNIS1NzZXlCMDg0dzRTOGdwWTAwVU40eUh0RWwwd2FFb1hfdElneGVUcFlOajJoeTRSZDJSQlltTkJxdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-video-5-greek archaeologists uncover massive",
+      "date": "2026-11-30",
+      "type": "video",
+      "number": 5,
+      "title": "Greek archaeologists uncover massive 2,000-year-old limestone structure in ...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "The Times of India",
+      "links": [
+        {
+          "label": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxONjM5dkxHdmUyZ1UzVlhvbGdZd2VXMUJwV01pVXoxb3luQWRfajFncEVaRTFYSjhCMlQwZzN1VDFjdjRObWJxYUFtU1FGSXIzdUhHZzlDc3dSS18yU2JGY3hQcFV5UktobU5HZ1BWbTFiWW1kWVE0WVkyTWtvS1NTNkh5TmFqOUhPckVxcXFIRXhxcDRXeERRX0wyUGFXbXBEdHBYSXViTTFHS0lLZFRWdF94bU1zZmg2OWlHeThrQWJoSlZDNTFNVDBCYjlSbWM4SUVFQXMzd1l1WWxVZFptcmNuMTQzcko5WHFZVHdvNUdmVkZfTTBMS1ZLSklkUTJsTlRCMDlucmo2SDI0MUNDdDBuUE1xdVhHSzdsZ2Y1WVBETTB1aVRBUnpDRzJoWlhuMDB1Uzh6ZlR4Z0JaSWVleVdSNmlIT3VtaHfSAc8CQVVfeXFMTzNEd1NuWGhHY0poWmNVLU1QekdtYTZwdF9mVHg1MHVFN3RfU1EybDBnZTZITXBUOUlLMmR6bTdfQjVzX08zMEJSYm5hbUdSekViVFo5Sm9MbDRHbVVjSUtWTlVicko2RFZkWlBZS29QNW1lTGdBeUxoLS1YdFpuY2d6MllIYzBfYTB6aFowVkhGSWdVYWQ1QnNRMzc3UEVSMXd1eDhmRHQzczBENERMNGZLaGJTN29vQXk3b243ZVgyZXBPUmxWN0ZMMGlXVmFlZjdaZ0k5aXQxSG9CTW02WWpEME5sU01SenpRbHA4T1RfQVRhTWN4bl9pVG9wVW9mdl9VdkFqV0IxSlhKeERqYnhtVkVEZ2JndnBxay1KMExrTURFdjAxMkdjdk1lTUsxRS1heGhXM1dXZV9ySzRIalc2T3REWEp0UFFRY3BfRXM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-video-6-archaeological discovery in egypt re",
+      "date": "2026-11-30",
+      "type": "video",
+      "number": 6,
+      "title": "Archaeological discovery in Egypt revives hopes of finding Alexander the Gr...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "BGNES",
+      "links": [
+        {
+          "label": "BGNES",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2g1bl9TdFNrTkRicmlRZFBocE56RkcxdFk5US1mLUVpZjlhUTV4UFZvdEozWjU1ckNoelRPQU4yZ3RwUlJSeEpyTVowQU9uZUxZeGt3UHluaFFKUU1acXJXc25tZ3h1QVpqNjQ4cXcwLTV4ZFZOMVhWb3ZvbUg3WmcyVHBWQ0M0dldPYnNsOG5TWF9JdzVaQTlYMVcxbmNvanpNcVZ6cTYwMG1oY1J3eWF6UnM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-video-7-ancient greek sanctuary discovered a",
+      "date": "2026-11-30",
+      "type": "video",
+      "number": 7,
+      "title": "Ancient Greek sanctuary discovered atop mountain — and it may have been ded...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Live Science",
+      "links": [
+        {
+          "label": "Live Science",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVTJfSGs2NGZDOFhrdW5jZjlzY1JHZ1JwLUtKQ1Q0Y002WmY0Mk40blZ5M3hGYUI1bjRjZVRfbnVrandsd3NGeTdaSlNxSlo5aTZWZkdCQ0UzM3dUQzV3TkYtTnMwN2NBN3BIdW1GdFdlRmdvbFk3dDl4Q1J0eDNXaVJORHdZR3lZazBkTmIzdzhvTTV0SDZOd21ZNVB5eWw0RlJBeExsMC0zRk5DakJWc0YxSVAzS0hWNlVST1YwOXRZb3JrdEZvSFNGVV9JUHE0MHRidHhia1lucGtS?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-video-8-unexpected discovery inside the rema",
+      "date": "2026-11-30",
+      "type": "video",
+      "number": 8,
+      "title": "Unexpected discovery inside the remains of a queen who lived 1,400 years ago.",
+      "summary": "This looks like a normal discovery until you ask the one question nobody can fully answer.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Vietnam.vn",
+      "links": [
+        {
+          "label": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkQ2WV9XVll6bW1PRGlHT3NMVzJaaEpaZUtsM21qMW1hWFF3SXJyYjh2TE9VNEFTSnoxTEMzSjI3ZThOZnlQNE5jRXZZdUdqWlUwM3hqblJ1ZTd0b0lkWWtESXA4YXhXTVY1aFBwSE9CR2hnTDIzSzhYZ2psTTRJRHVmVlhtVGtnLVlZSVEzTjdQU0lOU19lVUVOWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-video-9-in egypt archaeologists discovered t",
+      "date": "2026-11-30",
+      "type": "video",
+      "number": 9,
+      "title": "In Egypt, archaeologists discovered the remains of a structure that may be ...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Українські Національні Новини (УНН)",
+      "links": [
+        {
+          "label": "Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3htaENyMjB1QlJxV19vZjVySDNVNFlXMnhHU0hjMXlEdGgyN1FEbHpndEZIV1hDbkVjZG5wUzNTd2pEd0VNOWxiUDhzc1pPYm0ySVpsdmJWWmFJS3JHY2pPWFNuRkx6S3NxS3RDWmFJTmpQYUd6SWNzTG5YRUV0Q2JLMVdTbFJSOHJGLXcwN2NIVlo1Qm56YzBEb2tqN3JmOTVSdi0zSHRhZTBUNVhpTmlkR3RQTjVfd1lCbW4xMm1kdkZE0gHDAUFVX3lxTE4tancxZ2RNWDdlcV9SRDE4V29qSFN6OUlIVXVQakhrVU1JNTQtU3hlbWhWSXNjYllUdzk3Ymc3OEp2bEh6OHRSV2RiMUxLdVlNMTk1aGkxdHY4dVgzWWJaNHczZ2MwWjR6SzZIaGJPdnFDbEYtN3pCVE0wT25HYVRUUnBJeUhWRC1ibVZZbWxwaHBhT01Gc2p5bWdrZGlldzgwVkpqMUE2NEhsZzRrQ0xUckN5bnMwQzQ0ZVZHYzNIOTlCcw?oc=5"
+        }
+      ]
+    },
     {
       "id": "2026-11-29-ai-1-openai countersues apple over trade ",
       "date": "2026-11-29",
@@ -15,22 +351,6 @@
         {
           "label": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1UyNzVUM1VWYllDUVB5Rl9LVDYwZExiMWt2WFp4eWVUckVjdDhqbFFfSXR1b2NiRm9LbFZQZ2xlZTNkRmtaSkZnb2M4ekJwVkVxbE1jdmNlazc2QUMxallwb1JpTWRvVk9ZOW12SVM5MTZ4RS1CQkNGcW5qZlMySWJZTjBkNXBtZXByR0NuVWdJZWVXWW8zcWRsTUF1ZUJXMlNVNWxEM2l0VThn0gGyAUFVX3lxTE16T05QbEdEbTdCUklBU3kyX05YX2RxaTZrVl9yWTEtWDF4dThXOFAyODNDTjFHTy1LRmJkZEJpd1E0eTBOaWxkS0NXV1BIWFo0V1ZTU01JMzd5bVpkMHFWTEhSNEVBT3E1cXd1NVJFbEJtSXFURGpxMzlKOWtNTXg1amFKZDhEOWttUlhkU1Y2UmVnSUgwRWZqWmJmTzdRaVBNM01pczFxTnh0RzYxRk02MFE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-ai-2-mythos changes the clock what anthro",
-      "date": "2026-11-29",
-      "type": "ai",
-      "number": 2,
-      "title": "Mythos changes the clock: What Anthropic’s cyber-capable AI models mean for...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Industrial Cyber",
-      "links": [
-        {
-          "label": "Industrial Cyber",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZU0wUUtOY0pVT0pfYzJGaE1pY003d3NrYzdjaHY3T2dzQkRXeXB4cnJPemstN3RyLXZBSnUxb2hfMTVxeUg0SDVNTEp2dlJ0dXVZM2gxdEFUQndqR2E4RTlQZ1NZU1M5cUlZbGREMDhPcDZfcDJWMklCcUMyeEN1bTNuSkJzN0NKRG90RC13dTZEMzFObk0weTBHN0UtQUR3NGE3QVpwQWVXUjJlbFJXVVd6Z3FpTWhpeHlxdVl5bG1nTVl2Tlh4cFhmeGdoQzFzeTJyRnNXbXJmWXhDRk84?oc=5"
         }
       ]
     },
@@ -51,38 +371,6 @@
       ]
     },
     {
-      "id": "2026-11-29-ai-4-openai says heavy chatgpt users may ",
-      "date": "2026-11-29",
-      "type": "ai",
-      "number": 4,
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "TechCrunch",
-      "links": [
-        {
-          "label": "TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQWZET3dOcDNPZ1c3bnhSaGh6SkdXeGItdEl0dUNmbzVVZlhhSV8wZ1p0OTN5RDlfUXRZV3NMSXNnV2FxYXdVRWY5UnJZZ2FxbkVXNlFkWFFabHNfRTl2ZXJ5ZFVRd0prUkE0OFRYYktyVGNBemZkSGJZbXUzOVljaEtBdEhIT2Vydkhab2h1cFc0NDJyNVZMb29BQ3U2bUh3N2NETVpyenBmVVpRclBCWnpscjUwUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-ai-5-best ai image generators of 2026 the",
-      "date": "2026-11-29",
-      "type": "ai",
-      "number": 5,
-      "title": "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Ti...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "CNET",
-      "links": [
-        {
-          "label": "CNET",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZNWxfdUZFQ1lfVF93UUVIYlVucmJoMWRpQUw4Mm1mazFUM24tRVk0S0pfUkg3SDd0T0ZvYjZ1UlJkWGUyNGk5OGJhM2JLNjZENy04OGpoQXVKT1BZbmdVZ3F5c2hIQ1ZNb3VGTnZMRXlTYUREblRfcEc2LWw1QQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2026-11-29-ai-6-anthropic s claude ship ai agent rev",
       "date": "2026-11-29",
       "type": "ai",
@@ -95,22 +383,6 @@
         {
           "label": "Brave New Coin",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjlyUmFZY0hZbE1tS0RfenRkOVNuT0J0QUFyU0lCUXV3R25MMXVjV0RiYWs1OVU4SlpzTEh0VG5WdG11TFptQ2V1a2twRE1JeWNCVG5XbXBXQVNQN2UyVmwzMmN2bzllV0tHNkk4OXR6QnlCdDhQbnE5WW5Ub0tLZkxldnRaNWIzbXhCVG9LNzhTNGlEV2lXQTluQWE5TjNOTmhWaENKMWlEdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-ai-7-vogue business ai tracker",
-      "date": "2026-11-29",
-      "type": "ai",
-      "number": 7,
-      "title": "Vogue Business AI Tracker",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Vogue",
-      "links": [
-        {
-          "label": "Vogue",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZjdHNXA5d2R6TzFwTW9Ib3dIX0IyUWprZ1QzSWtnSmdZVms3aENwcTJkaHJxOEVDWUNkX3NZX2pDbkNUa1F1Ui1sZHlJUDgzR185TmhLVElfX3hzUFlBMnp2eHpPQkgzcU9rVkhaUExBY0doaHNn?oc=5"
         }
       ]
     },
@@ -191,70 +463,6 @@
         {
           "label": "Traders Union",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYlk2X1M5RVQ3Q3lQLThvbXhZLVNfTktLbHVxbGctOTZlZnRnX0M2OXBCYmIxR1g3Rms5Y3VYVVRaWVg3ZHZCYkRpdnlmb01UcGJHckdiSnRYVnhmRGxqZ1F2anpXYUdERTdzMGl3b3duUG5UWGRiVk1DX3VmM1B0X2xtSURZTHBQS2FPMG43V0Z2Y0hHb1BIUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-video-1-i would love to discover attila s gr",
-      "date": "2026-11-29",
-      "type": "video",
-      "number": 1,
-      "title": "'I would love to discover Attila's grave': Live Science readers weigh in on...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Live Science",
-      "links": [
-        {
-          "label": "Live Science",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbkRGbE1kb3Q1d0JhUFFDR2YtTjktUzVhYWRBVHBQbkhrYXFWYjRpLVhqVl9ITE83WmtlWkZGUHVwdUktWk56QWVQWWVIQ0pXX2pEV1IwVWxZTjJNX1FGN184YkkyamJsMV9JclVmcVhUOFVVTWxMRndKZGMyZUk3ZmtnbldKT2k1UE9fekVSck1nZVBDSTB2dzM2THBVN2ZBcy1ibVljOUE3TThkaFViNVRXSU5LdjA4X3JTaXVyMFZySGJsRmZkRlV6c3ExNU9sdFlscU9nVU9TUERuX3NJSWdQVW1oaEZZYzdMTkR3bGozZjhUZ19zaTVYbDc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-video-2-mystery of alexander the great s tom",
-      "date": "2026-11-29",
-      "type": "video",
-      "number": 2,
-      "title": "Mystery of Alexander the Great's tomb may finally be solved after major dis...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Metro.co.uk",
-      "links": [
-        {
-          "label": "Metro.co.uk",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOREZfOUFDU0pGVWg0d3pLNllHNXBMU0I0MGJ3dnVUd0VidjFIT3RMRl9KTm1IUXB6Q3NGOXloalpsMV84YndZdmhjSG1IMktrNlBHN3lNSlgyQThYT25PWTJPdDRyOV9kU0gwV1JnNkt0OGxMc2czYXMxYWdvT09JN3RQQTd1amVuUEZFem5NWks2SWlVVzloQzJxdmdKUnRsVVdoM2ctaEXSAa4BQVVfeXFMT212RURpSkJDanJxTTJTOXFSV3dxendwUGhRMEFtSTE4X3gtSU5Da3A2b3FiM0c1SGYtcHI0eklRQ01kdGJxSGt3RU5EWnJqRDRoYlNXbFdiX3JIRlI0UW5GUGtCWEt3dTRQc3R2anFVcVIwZGhhSVBtRXVpZkF6YkRKNFBOdnM3SENuT2xNS3lhWmF4Y0ZuXzBlN2NSVVdLNy00V2cwQ2NsRkxHeUFn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-video-3-in egypt archaeologists discovered t",
-      "date": "2026-11-29",
-      "type": "video",
-      "number": 3,
-      "title": "In Egypt, archaeologists discovered the remains of a structure that may be ...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Українські Національні Новини (УНН)",
-      "links": [
-        {
-          "label": "Українські Національні Новини (УНН)",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3htaENyMjB1QlJxV19vZjVySDNVNFlXMnhHU0hjMXlEdGgyN1FEbHpndEZIV1hDbkVjZG5wUzNTd2pEd0VNOWxiUDhzc1pPYm0ySVpsdmJWWmFJS3JHY2pPWFNuRkx6S3NxS3RDWmFJTmpQYUd6SWNzTG5YRUV0Q2JLMVdTbFJSOHJGLXcwN2NIVlo1Qm56YzBEb2tqN3JmOTVSdi0zSHRhZTBUNVhpTmlkR3RQTjVfd1lCbW4xMm1kdkZE0gHDAUFVX3lxTE4tancxZ2RNWDdlcV9SRDE4V29qSFN6OUlIVXVQakhrVU1JNTQtU3hlbWhWSXNjYllUdzk3Ymc3OEp2bEh6OHRSV2RiMUxLdVlNMTk1aGkxdHY4dVgzWWJaNHczZ2MwWjR6SzZIaGJPdnFDbEYtN3pCVE0wT25HYVRUUnBJeUhWRC1ibVZZbWxwaHBhT01Gc2p5bWdrZGlldzgwVkpqMUE2NEhsZzRrQ0xUckN5bnMwQzQ0ZVZHYzNIOTlCcw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-video-4-archaeologist kathleen martinez beli",
-      "date": "2026-11-29",
-      "type": "video",
-      "number": 4,
-      "title": "Archaeologist Kathleen Martinez believes Cleopatra was buried near Alexandr...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Futura, le média qui explore le monde",
-      "links": [
-        {
-          "label": "Futura, le média qui explore le monde",
-          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNWGFaTzlSZDhxbDhuUFctME1HZlVlWEVCamlDN3JlVGZHV3pNdG9RRjZVQ25qUzNTMEdfYVNVOXZUcWl3TE03N3pxdkZBb19SbjFjQ3dNOFBhNHRvcGlPQ2J0TjUweUtaNzN2X000MFhLcWpQc2N1aXZXQTM4M29VRkFYSzA2SmotNVlkbG9aSENaR3hhLTVHV0tieFVrRnpaenpNYTJFOTlXSWtmR2NCVUFOdGcwOHFtVDFzUlFzRGI5VWNsV0prRG0yUURaaEllcE9LTkNfaXI3Q1pBaUtYZmR5bmNqOHVDSGUtVDBYSXZ6S3A3enJhVGxUcXE5NjNIS1NzZXlCMDg0dzRTOGdwWTAwVU40eUh0RWwwd2FFb1hfdElneGVUcFlOajJoeTRSZDJSQlltTkJxdw?oc=5"
         }
       ]
     },
@@ -467,38 +675,6 @@
       ]
     },
     {
-      "id": "2026-11-28-video-5-archaeological discovery in egypt re",
-      "date": "2026-11-28",
-      "type": "video",
-      "number": 5,
-      "title": "Archaeological discovery in Egypt revives hopes of finding Alexander the Gr...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "BGNES",
-      "links": [
-        {
-          "label": "BGNES",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2g1bl9TdFNrTkRicmlRZFBocE56RkcxdFk5US1mLUVpZjlhUTV4UFZvdEozWjU1ckNoelRPQU4yZ3RwUlJSeEpyTVowQU9uZUxZeGt3UHluaFFKUU1acXJXc25tZ3h1QVpqNjQ4cXcwLTV4ZFZOMVhWb3ZvbUg3WmcyVHBWQ0M0dldPYnNsOG5TWF9JdzVaQTlYMVcxbmNvanpNcVZ6cTYwMG1oY1J3eWF6UnM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-28-video-6-ancient greek sanctuary discovered a",
-      "date": "2026-11-28",
-      "type": "video",
-      "number": 6,
-      "title": "Ancient Greek sanctuary discovered atop mountain — and it may have been ded...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Live Science",
-      "links": [
-        {
-          "label": "Live Science",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVTJfSGs2NGZDOFhrdW5jZjlzY1JHZ1JwLUtKQ1Q0Y002WmY0Mk40blZ5M3hGYUI1bjRjZVRfbnVrandsd3NGeTdaSlNxSlo5aTZWZkdCQ0UzM3dUQzV3TkYtTnMwN2NBN3BIdW1GdFdlRmdvbFk3dDl4Q1J0eDNXaVJORHdZR3lZazBkTmIzdzhvTTV0SDZOd21ZNVB5eWw0RlJBeExsMC0zRk5DakJWc0YxSVAzS0hWNlVST1YwOXRZb3JrdEZvSFNGVV9JUHE0MHRidHhia1lucGtS?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2026-11-28-video-8-massive limestone relics found by ar",
       "date": "2026-11-28",
       "type": "video",
@@ -623,22 +799,6 @@
         {
           "label": "9to5Google",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FdGduMWJCdFNSNXlxUmRGSFd4RVN5M3ZCbUxRVGVNYTdQcjlVODZKQzNlNURwZmwzMEZyRDBoclZBR0xtWDA4dkRJLWtRZlFGVHJyb1JSRHU4WnRBMGFFeWNyREVUT3FldHFlQldR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-ai-10-your content workflow gets a 65 earl",
-      "date": "2026-11-27",
-      "type": "ai",
-      "number": 10,
-      "title": "Your content workflow gets a $65 early Black Friday lifetime upgrade — Chat...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Mashable",
-      "links": [
-        {
-          "label": "Mashable",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMTlwSEVWSU01eGNERGpTR05GSUprT0lkbFB2UUFOY29RTzNEVzJ4a0ZNbXVYZktmUjdvQWk5VkYtR0dxVkM3dlFvVTFlVVN4MS1wYmhlNmxndUc0Rm5hWW5MTDR4RmRVazlITHBTYkYyRDQ1THEzak93T1ZyQUhkVDlGZmt4NTJVT05BTQ?oc=5"
         }
       ]
     },
@@ -15839,166 +15999,6 @@
         {
           "label": "OpenAI",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KREpjX0wxZ2hweXkxbzN2cmFNT0VmZENCbUp1VS1NWTh2NXJCdEZuazlqYXlVallVVGp4RnY3RFBlQWdqWGU2a2FPWGZ1WXJUVEhz?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-25-ai-8-it s greg brockman s openai now",
-      "date": "2026-08-25",
-      "type": "ai",
-      "number": 8,
-      "title": "It’s Greg Brockman’s OpenAI now",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "The Verge",
-      "links": [
-        {
-          "label": "The Verge",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1Rnck8wS3ZmSnVPVnRVeFJOWHRUR0N5V243VGc1eG1CaFlONUQ5RlRDR0JuZXY0djhUUHBWTm44MG1uakhNY01jdjhIXy1USEtkUWlMTEpUTDJDOXJ3YTJ1VUtVNmxWNHotTnluR3d3Wkp4Nm9UUU83SnQ2YjRWWTVfY2E4b0RhU0JQMndXT0VzR3FvQ184OHRB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-25-ai-11-anthropic opens claude academy with ",
-      "date": "2026-08-25",
-      "type": "ai",
-      "number": 11,
-      "title": "Anthropic opens Claude Academy with free AI courses and workplace rollout g...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "EdTech Innovation Hub",
-      "links": [
-        {
-          "label": "EdTech Innovation Hub",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ2xlR05ScHBEWGpOdVRLZ01xTGhrWnhuS1gtTUtwdDItZkRTSkExZFVOaWFrUmdFMDg0SkZzSWhVMFVpRlE0R2NkS1U3eElTM1hJdW9QeWF2eldueG9iQTVTc2w3SjhNaUpnRk5aalQzamNGTHBnWFpqZFVJem1xdTFOelBULWpGRlVDMU5Sc2JFSjZRUzY5cXotSWxZMjlwZzNmX3dCb29HOW9GSlhta0ZnUEw0ekczdF9Zd2dn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-25-ai-12-thomson reuters built its own ai mod",
-      "date": "2026-08-25",
-      "type": "ai",
-      "number": 12,
-      "title": "Thomson Reuters Built Its Own AI Model to Loosen Its Grip on Claude",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Startup Fortune",
-      "links": [
-        {
-          "label": "Startup Fortune",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTlVXzU2NTJoNUVJLVB0SE82T1VnVVZob3Fmam0wMl9LcWNHRTlEOWlCVFE3S2VSNXoyYXBmc2J3bjY2SjgtRFYzejl2ekk5NnAxTzNSbl9wdEtlTnNwczFHVF9JYjNYQnZNcER4T0xQWHlLSlgzMHpKaUl5TzFCZ3ZYMEJJRU1XdmRkSExPcE1XM2M5dDlJck81dw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-25-video-1-archaeologists may have just reveale",
-      "date": "2026-08-25",
-      "type": "video",
-      "number": 1,
-      "title": "Archaeologists May Have Just Revealed a Lost Egyptian City",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Popular Mechanics",
-      "links": [
-        {
-          "label": "Popular Mechanics",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRC1XY1FjTl9KUS1YOGpNNEZxMWdWcjl2VE5jVUswWURCTTNBWmpLX3c3dHVnNzI5X1JNQzBTSWR1dHpIWGpwb1dGUjVObkxDVzM1aE9CenZsTEcxeW9qNEVQQkx5OGtudHZxOW5YWFlvZDVlOWVqdkpWaHdtVVNrMlJDY3VCZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-25-video-2-archaeologists unsealed an ancient e",
-      "date": "2026-08-25",
-      "type": "video",
-      "number": 2,
-      "title": "Archaeologists Unsealed an Ancient Egyptian Tomb and Discovered Something C...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "The Debrief",
-      "links": [
-        {
-          "label": "The Debrief",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOUNlSHktaUVQeFVWMWJGYUlDdjVwbkRUU2JDNzhjWWhYMHhmUzRlYnVlbG9PVHkzbjVIamN4R203ZVc0TGVtbVJmTDRiRmZ0dy1rQWhhUUNsOG1xTnB0MHF3dkdSWnh1SGJMSTdEQThGallGbjM1b1lfamUxUmgxdnVjd1Y5QTYxN01DYUotNk9qY0FhWmNBd3l0eUZzdGZuaUpVX1NaVnJCVTU4RVJLei05Y0JKU2hLbHVyLWxDUjN5b28?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-25-video-4-ancient clue cracks open a 2 000 yea",
-      "date": "2026-08-25",
-      "type": "video",
-      "number": 4,
-      "title": "Ancient clue cracks open a 2,000-year-old mystery near famed Colosseum",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Fox News",
-      "links": [
-        {
-          "label": "Fox News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUhfUEFseTc3MngyZ1ZkMTYtdW5ULUZHR2FzVzhJWVRQQzBRZnpoaC1TR29DdmdRZHNmSEpQcUl0SGlRQW9JcGxPUW05Zk03Z0U1cHBZWHFsMTNlNzl5Z1NtaGZPdWtvX1ZEWmUyYVBFUlZwUHBhMWZMY0hyTHlUN0RNdEtuRmQwc3hheElTZ0wxV28wRkRpZWxIWmNLU1XSAaQBQVVfeXFMUERKUm5FLTE3VXg3TG5sRENLaUg4dGxNbjdnM2RtRWJTSlNjYzBvU05UcUtOWm9TMXFCQm1zWHFxWUh4TVlpWE8yV29JWUJPaGFnQlBBNmlyZE9qX3QtZlRPci1nMjIxYTFaU3A5LUlPV3c3U2lwUjlMM24zSzR4R2lEcXJBUVZMMG5uZUY4cTFuMTNZazhDb0pPeV9JX1dkaWllbjQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-25-video-5-archaeologists discover etruscan wel",
-      "date": "2026-08-25",
-      "type": "video",
-      "number": 5,
-      "title": "Archaeologists discover Etruscan well that was ritually opened with offerin...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Live Science",
-      "links": [
-        {
-          "label": "Live Science",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcDg5emx4WFF5cnNfY1pfbDFpRUM5OU9Uai1PVXRFVlB6Vk5hdWlCRXBabDNGRzBrSjBydHpEUXJXNnJtV0NVNS1lTmJKZjNyeDBTU3pjNUYxUGdiNDZTOWZEOU40cHYyNWV4NGg3OFltTTdBalQ1a05OYW1DdTVjVWd0T1VucUUxUlFoRVZFVXdXZkJmVTJ3S2xZNllKc3FfSGxDV2FKWUtwM3NSZjVBWVJPUk9iaS05Q29MMkp3RVMwVGw5QldCSzVaNnBDdHB1Zkx5NXVkLW43NUkyNFpCRTZiUUt6QXFwRTViNy1yMEwwQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-24-ai-2-openai wants chatgpt to learn how yo",
-      "date": "2026-08-24",
-      "type": "ai",
-      "number": 2,
-      "title": "OpenAI Wants ChatGPT to Learn How You Work. Its New Mac Feature Raises Priv...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "inc.com",
-      "links": [
-        {
-          "label": "inc.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZTlzVFlXVzF6RDJvMzhtMDB6Y0hGQTZ0NDQ5Q0w3UmZGZmRXLUwzeEY1YUpXM2t0VGV5T3hybUNXb1B3ZFhGZDVhc2EzcjhySVZ6aF9JMmptTmkwTnFDcHZJaVpyOFJ0clg3RzVZSktTVHpQWkRDX2tqaG92Z2NDcTZmWC1MTTNuMkNpNEdwX1F0cGZsWGdmWFFud21RSGg5ZVhybjJaNkV3dVJfaFRyT3RlN3hTZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-24-ai-5-why has abnormal ai partnered with o",
-      "date": "2026-08-24",
-      "type": "ai",
-      "number": 5,
-      "title": "Why Has Abnormal AI Partnered with OpenAI on Daybreak?",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "AI Magazine",
-      "links": [
-        {
-          "label": "AI Magazine",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RQkgxRFpNTjMwUEluQVBfVF9sdHdCQ29paklCZDBiczdXRjNtSnJUdGgxUmZac0hVVXZYTmtrU1BwY0owVkNZcjhSTzN4cVNMWHlOUzk5Zk5GcXJ4MExjWG5rczZ5ck9TeTMyWEpLRnVjOG9xMDRTdg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-24-ai-6-chatgpt vs claude after testing both",
-      "date": "2026-08-24",
-      "type": "ai",
-      "number": 6,
-      "title": "ChatGPT vs. Claude: After Testing Both, I Have a Clear Favorite",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "PCMag",
-      "links": [
-        {
-          "label": "PCMag",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWlQ2eURsZjFnMmgtN0VUSlpPWEk4NGRMRWo3RDVfYWtkWnBiTlJHdmJyMWVOLTJfYmgtSmwwSlJIc0IwaW9SYUhGUEtsTzRqckJuWlB2Wk1oN2FRZ1M4S3p3a1poTXlISEtPZ1JTZ0ZzSnNHUTA1RTJsZ0E5RlhTbnRwUDVsWU55UVhybW1pSXl3SkduUnNaYTVleUpiTVBXMmJIODMtQ2NfZw?oc=5"
         }
       ]
     }
