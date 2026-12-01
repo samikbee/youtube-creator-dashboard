@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T02:24:18.519Z",
+  "updatedAt": "2026-12-01T09:41:31.430Z",
   "dataSource": "youtube-data-api-cache",
   "privateMetricsAvailable": false,
   "channels": [
@@ -638,11 +638,6 @@
   ],
   "history": [
     {
-      "date": "Oct 18",
-      "views": 10632,
-      "likes": 209
-    },
-    {
       "date": "Oct 19",
       "views": 10632,
       "likes": 209
@@ -851,12 +846,17 @@
       "date": "Nov 30",
       "views": 10638,
       "likes": 207
+    },
+    {
+      "date": "Dec 1",
+      "views": 10638,
+      "likes": 207
     }
   ],
   "weeklyHistory": [
     {
       "date": "Days 1-7",
-      "views": 10632,
+      "views": 10634,
       "likes": 209
     },
     {
@@ -871,7 +871,7 @@
     },
     {
       "date": "Days 22-28",
-      "views": 10635,
+      "views": 10636,
       "likes": 208
     },
     {
