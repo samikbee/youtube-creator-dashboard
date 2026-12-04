@@ -6,15 +6,15 @@ Date: 2026-12-04
 
 ### A) Daily public-source recommendations
 
-#### 1. A 1,200-Year-Old Monument Fell Over. Then Archaeologists Found a Mysterious...
-- Title: "A 1,200-Year-Old Monument Fell Over. Then Archaeologists Found a Mysterious..."
+#### 1. Mayan mystery: Archaeologists find royal tombs with scores of dead
+- Title: "Mayan mystery: Archaeologists find royal tombs with scores of dead"
 - Bucket: Archaeology mystery
 - Source links:
-  - [Popular Mechanics](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcnhPNnkxalJXSkxhWThicHprdVp2bmlWSTE2X0hPeEtUbTJRcmFSUXJ1TXJfeVdyZTNCNWN3MWVVQ1FqOG1iQXd6cTlndFF1Z0w4RnF5QkpKeXIxWGdsMVJDblV5SG5WV3JNWjQ3UFM4NTM0UVVSaDVqNWhfTGRzTUlpeG5fU1R3TERpbDIzSFRGVjNPeFFxYjhRcHVveHVK?oc=5)
-  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=A%201%2C200-Year-Old%20Monument%20Fell%20Over.%20Then%20Archaeologists%20Found%20a%20Mysterious...%20mystery%20shorts)
-- Date/recency: Wed, 02 Dec 2026 14:00:00 GMT
+  - [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdk5vSHRhN1FQaXFPaEtyZ2tRZXYzOHJpckJ0TzBPSjZ2QktWX0luaXo2TExSU0lGNVBUa2RLMUZ1R1JpWlFGTEYyTGdrYWE2azA0T2U3enZDWkM5elA5SGVmMThVTW1wSDlReFhmSjR6TG5aaVRfUmt5ZEpQejktMjBvTUlCS1NnaTRQYW56Y1g0UF9DME1JWjJnSExTRXB1OEpsdVV2NFM2TmdTSmhlaHhkVW1rN0JVMVAzWGJOYlZ1MnBE?oc=5)
+  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=Mayan%20mystery%3A%20Archaeologists%20find%20royal%20tombs%20with%20scores%20of%20dead%20mystery%20shorts)
+- Date/recency: Thu, 03 Dec 2026 21:24:48 GMT
 - Engagement signal: Fresh public news pickup; use YouTube search link to verify current video traction before filming.
-- Why it is trending or likely to perform: A 1,200-Year-Old Monument Fell Over. Then Archaeologists Found a Mysterious Head Nearby. is recent, specific, and has a built-in curiosity gap.
+- Why it is trending or likely to perform: Mayan mystery: Archaeologists find royal tombs with scores of dead is recent, specific, and has a built-in curiosity gap.
 - 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
 - Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
 - Best for: curiosity
@@ -76,35 +76,7 @@ Date: 2026-12-04
 - Best for: curiosity
 - Confidence score: 8.0/10
 
-#### 6. Milk, Wine, and a 2,000-Year-Old Baby Bottle: Inside Menorca’s Mysterious C...
-- Title: "Milk, Wine, and a 2,000-Year-Old Baby Bottle: Inside Menorca’s Mysterious C..."
-- Bucket: Archaeology mystery
-- Source links:
-  - [SciTechDaily](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUZqdzMtRDJqWmM0VDBfZHNVV2tleFdZQTJsOGM2Rk4taUVSaVhrUVk4c1JQNnpMczJLemZVRzdWVHZJektfMEFUNlAtTlJOdGZjc2wyVzlCeGhJRk1YME5UeW5JR1VoMGkteEFON1V2UTVHYmR4dEk3c1Q2eHk5MHhXMVNxR1c0WWF3M1I1QkdCUEJ0aDd1ZHJZSHFlendlTG5yOUgwTTE?oc=5)
-  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=Milk%2C%20Wine%2C%20and%20a%202%2C000-Year-Old%20Baby%20Bottle%3A%20Inside%20Menorca%E2%80%99s%20Mysterious%20C...%20mystery%20shorts)
-- Date/recency: Thu, 03 Dec 2026 16:03:05 GMT
-- Engagement signal: Fresh public news pickup; use YouTube search link to verify current video traction before filming.
-- Why it is trending or likely to perform: Milk, Wine, and a 2,000-Year-Old Baby Bottle: Inside Menorca’s Mysterious Cave Tombs is recent, specific, and has a built-in curiosity gap.
-- 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
-- Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
-- Best for: curiosity
-- Confidence score: 7.8/10
-
-#### 7. Ancient tunnels and a mysterious burial structure discovered beneath Hagia ...
-- Title: "Ancient tunnels and a mysterious burial structure discovered beneath Hagia ..."
-- Bucket: Archaeology mystery
-- Source links:
-  - [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUViSmNNN2d4MWdaMVJnSmZiNlFodGZXZU5RYnBYRTlKaldGTXNvNUdvU0Y3QlhTVTlYNjhoMGVFUUo4M213UGZQMWdyaXRydlE2cm1KYkNncXhaS01Na05XRjVkRXVpbE9NTDlvQlVmUWd5eW9uMkNWa2lvenN3S3RpdWc2ZXVVUjgxS3lHV3JCNWFJZ0tOcWJUR1BuVE1TM0FHV1IxSl9yaWpOR0pTRU9FMXpjU0HSAbYBQVVfeXFMUFRyMjNpaERCUUhGN3VudmhNeTByVDVDZWZqTmxUMEV3Q1FOOXN1R2xhdGJoWWZyN09ONzFvSFl4aHdEMHRjd3hiTzc3aE5TN0JJMnA0SGdld2libVZzWW1lem45X1dxTTR1Y3pKYkpkM21ianI3ZXh1d0FGZTZDbkliel9mb19rRlVQajNzNGkzZURITE55a0NpYUt1eU4xX1FFcHp5LTRRS19ZbFhuSXIxNktVMUE?oc=5)
-  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=Ancient%20tunnels%20and%20a%20mysterious%20burial%20structure%20discovered%20beneath%20Hagia%20...%20mystery%20shorts)
-- Date/recency: Fri, 27 Nov 2026 04:05:55 GMT
-- Engagement signal: Fresh public news pickup; use YouTube search link to verify current video traction before filming.
-- Why it is trending or likely to perform: Ancient tunnels and a mysterious burial structure discovered beneath Hagia Sophia in Istanbul is recent, specific, and has a built-in curiosity gap.
-- 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
-- Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
-- Best for: curiosity
-- Confidence score: 7.5/10
-
-#### 8. Alexander the Great’s lost tomb may be hidden beneath an Alexandria park, a...
+#### 6. Alexander the Great’s lost tomb may be hidden beneath an Alexandria park, a...
 - Title: "Alexander the Great’s lost tomb may be hidden beneath an Alexandria park, a..."
 - Bucket: Archaeology mystery
 - Source links:
@@ -116,17 +88,45 @@ Date: 2026-12-04
 - 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
 - Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
 - Best for: curiosity
-- Confidence score: 7.3/10
+- Confidence score: 7.8/10
 
-#### 9. New Discovery Revives Search for Alexander the Great's Lost Tomb - POLITIS
-- Title: "New Discovery Revives Search for Alexander the Great's Lost Tomb - POLITIS"
+#### 7. mystery of the ancient tomb: no remains, yet filled with treasures.
+- Title: "mystery of the ancient tomb: no remains, yet filled with treasures."
 - Bucket: Archaeology mystery
 - Source links:
-  - [POLITIS - To the point](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM1RJenVtYVNhUldPN0dZUEREeExOaXRuOFBaUEVFVm40UmdxVVluQl9VMFI5dldWcFNxSy1MbG8xNlN3WnJuYWFfMWROQ2hJVHJFd20zc0RLOU5DMEM2SFlSekNDc0JBQTlaRENObU9MX09wQUpmVW5jOGczclM0R1NLNjhIQm9aWVM2LXNTUExKTGF2dVZnVzkxcTcyVnlfQWJJUnIweEU?oc=5)
-  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=New%20Discovery%20Revives%20Search%20for%20Alexander%20the%20Great's%20Lost%20Tomb%20-%20POLITIS%20mystery%20shorts)
-- Date/recency: Thu, 03 Dec 2026 09:05:50 GMT
+  - [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaWZNcUQ1VkdqYVJEY2l2emszUk1RMmpOcWltOW5xUjl3TEdEOFhyM19fZC1JcUlEUmlPRmRIU1cxX3FuYzVNVTR5MU1PdjU3d3hiM0ZtM2M1RU1xZUZvTFZuYmNCM0hSMmU1ODhDZWJodXlmdmp3SG1iTE16RFV6X3laUF9QSzdjQ1E?oc=5)
+  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=mystery%20of%20the%20ancient%20tomb%3A%20no%20remains%2C%20yet%20filled%20with%20treasures.%20mystery%20shorts)
+- Date/recency: Thu, 03 Dec 2026 07:16:15 GMT
 - Engagement signal: Fresh public news pickup; use YouTube search link to verify current video traction before filming.
-- Why it is trending or likely to perform: New Discovery Revives Search for Alexander the Great's Lost Tomb - POLITIS is recent, specific, and has a built-in curiosity gap.
+- Why it is trending or likely to perform: The mystery of the ancient tomb: no remains, yet filled with treasures. is recent, specific, and has a built-in curiosity gap.
+- 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
+- Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
+- Best for: curiosity
+- Confidence score: 7.5/10
+
+#### 8. Archaeological discovery in Egypt revives hopes of finding Alexander the Gr...
+- Title: "Archaeological discovery in Egypt revives hopes of finding Alexander the Gr..."
+- Bucket: Archaeology mystery
+- Source links:
+  - [BGNES](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaG9mNWxCWlRDQkhNY1poYk9ieHpNQ2FVV21VNWR2T3RJRENfbGo3N3l0VXJUSEc2YWxjSHpRQXJxS2xRUVMzZldGbWV5N1VLQVVnYnJrTjlrTEYzblNDWXM2bFlpLVpNWlpXaGEzZlJQQ1RkcjZpZk5BSkhfaXJpRk1hbGNncTI1Qzh6WVZRcmFwREdOd3h3VVZoVHRDRGNLTWkyNkpNMThvZ19IRklWbFI0ZGVIUQ?oc=5)
+  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=Archaeological%20discovery%20in%20Egypt%20revives%20hopes%20of%20finding%20Alexander%20the%20Gr...%20mystery%20shorts)
+- Date/recency: Sat, 28 Nov 2026 02:11:35 GMT
+- Engagement signal: Fresh public news pickup; use YouTube search link to verify current video traction before filming.
+- Why it is trending or likely to perform: Archaeological discovery in Egypt revives hopes of finding Alexander the Great's tomb is recent, specific, and has a built-in curiosity gap.
+- 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
+- Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
+- Best for: curiosity
+- Confidence score: 7.3/10
+
+#### 9. Ajax was a legendary Trojan war hero — have archaeologists found his tomb?
+- Title: "Ajax was a legendary Trojan war hero — have archaeologists found his tomb?"
+- Bucket: Archaeology mystery
+- Source links:
+  - [Live Science](https://news.google.com/rss/articles/CBMisAFBVV95cUxQckVuWmN5bENzSVIxNEVBNmkxVDFPckFPcW14YlJDeHlQNVpRN09rY043LXgxV2tOMDhIRHQxMThtaHotS0dQZlhQSW1hcUdKSl9jUjBJWlJkTmx2d0s3aE5iWkNCMjI0di1zdXFlWkN0WFVsa0ZYQUJSdDNhS1ZiTFBZZFZWOFQybEx5cGdRRGRXM3paMFVHVE1jelc4NEZYbjhOWHhPYmZzZU9YRklELQ?oc=5)
+  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=Ajax%20was%20a%20legendary%20Trojan%20war%20hero%20%E2%80%94%20have%20archaeologists%20found%20his%20tomb%3F%20mystery%20shorts)
+- Date/recency: Tue, 01 Dec 2026 12:00:00 GMT
+- Engagement signal: Fresh public news pickup; use YouTube search link to verify current video traction before filming.
+- Why it is trending or likely to perform: Ajax was a legendary Trojan war hero — have archaeologists found his tomb? is recent, specific, and has a built-in curiosity gap.
 - 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
 - Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
 - Best for: curiosity
@@ -134,121 +134,121 @@ Date: 2026-12-04
 
 ## Section 2: AI News and AI Video Trends
 
-### 1. Momentic builds software tests that adapt as products change
-- Headline/title: Momentic builds software tests that adapt as products change
-- Source/platform: OpenAI
-- Source link: [OpenAI](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ONmtzX1dhalRwRklLRVhOTTItRzRBRHNRRU1ETHZtVkE0UWZpMUpDUXJLTzhUVm8zR3U0MVlrd0NLUEs2aEFMUnBqY1BDWTQ4UnRpLV9vRlIwelFZck05UGkycXI?oc=5)
-- Date/recency: Thu, 03 Dec 2026 01:14:45 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 2. Introducing Gemini 4 Live and Gemini 4 Live Translate
-- Headline/title: Introducing Gemini 4 Live and Gemini 4 Live Translate
+### 1. latest AI news we announced in November 2026
+- Headline/title: latest AI news we announced in November 2026
 - Source/platform: blog.google
-- Source link: [blog.google](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVVPa3JYRFFia0hBcG1qUFBTS010eUZwTWkzU2llNFBHVGptdGxGZzdqWGc3MGpNU1ItUmxqNXJNSGFNLXU4azhwZW91V3lqMk5ZQWVsUjFadDgyTWNIRk5sd0lhU3RlbkRQbENGRWFWaEVmQ2RJYVBLbTlzZVRmY2xoakZLY3N0ZTZ2SXRDQUlRQ1IzOVNBcWVKTlY4OFhQWGRWLWp6LVFCcUdncTQw?oc=5)
-- Date/recency: Wed, 02 Dec 2026 17:16:34 GMT
+- Source link: [blog.google](https://news.google.com/rss/articles/CBMijAFBVV95cUxPd09TXzl1bGkzcEtsZGdwa0FJTUljd1NwYVJmZ2FVMmhkRFJOUEZWVkxBcDlvVGotWms0VllGUWs3dHpNMGUtZmZuSjVsdE9wUXpHYVQtc3B6SUllLVlGMGtsWVNiSEpORks1MWtUQkZ4LVJNYnIxRDViNEZwTWN2VUhPQk5iNWR4aThUcA?oc=5)
+- Date/recency: Thu, 03 Dec 2026 22:02:14 GMT
 - Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
 - Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
 - Engagement signal if available: Public news/RSS pickup
 - Category: AI news trend
 
-### 3. Who’s suing AI and who’s signing latest: Apple announces raft of Siri AI ne...
-- Headline/title: Who’s suing AI and who’s signing latest: Apple announces raft of Siri AI ne...
-- Source/platform: Press Gazette
-- Source link: [Press Gazette](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5)
-- Date/recency: Tue, 01 Dec 2026 08:00:00 GMT
+### 2. AI startup Cognition valued at $78 billion in $3 billion funding round
+- Headline/title: AI startup Cognition valued at $78 billion in $3 billion funding round
+- Source/platform: Reuters
+- Source link: [Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5)
+- Date/recency: Thu, 03 Dec 2026 20:13:43 GMT
 - Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
 - Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
 - Engagement signal if available: Public news/RSS pickup
 - Category: AI news trend
 
-### 4. AI Tracker: Study finds AI can flag critical patient messages
-- Headline/title: AI Tracker: Study finds AI can flag critical patient messages
-- Source/platform: Modern Healthcare
-- Source link: [Modern Healthcare](https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5)
-- Date/recency: Thu, 03 Dec 2026 16:37:10 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 5. AI Encryption Claims Draw Elon Musk’s Attention — Anthropic, OpenAI Could T...
-- Headline/title: AI Encryption Claims Draw Elon Musk’s Attention — Anthropic, OpenAI Could T...
-- Source/platform: TradingView
-- Source link: [TradingView](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTnB0TDlTLXIzSFpPMWVubEJHaDByalh3djZ6eXVkMVFVWExNRkxIX05xNTFvSXdXS0hWQTFGRFNya29QTTd4Ump5Y2pGQlZZYVRNeW9HZ0l2RnRNempJM1JsbXZ2WkZ1QktWZHlBNFRNM1ZzTy1JVWoyRlFvNEVqd0lPdmxoRmlad3FHMmVCM0s5cHJ5WE4yUGttUGg3OFZfSDhIQmhvWlpLMHRkanp0OFpRdlBLcGE4T0dsbzdMSzNBWjY3b1dOMXpUcDFkcGNINUJrdUhOTjNpVkVGN1ZOLUMtQWoxbEtPSEVMZTEya1VZTjVlaEpZT3EyZWs5Q0hvM0ZOd0VGTmUtVUU?oc=5)
-- Date/recency: Tue, 01 Dec 2026 06:50:00 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 6. AWS and OpenAI partner to help enterprises secure, build, and scale AI
-- Headline/title: AWS and OpenAI partner to help enterprises secure, build, and scale AI
-- Source/platform: About Amazon
-- Source link: [About Amazon](https://news.google.com/rss/articles/CBMifkFVX3lxTFBSYmxHb01sd2pkZ0lXYTJ2Wl9CVVQ0R01VT0VyLTc5azNEbndFMmlPUDNlcTVpT1I0OEVLUHZQOGRxYjl1cGN5cGtYR0FsUUkwRTlPc2o4amVpVko5VVFTdXQ4VGFPTUNPUXhBWlBRdmxEeGZqYU1KbjRqRGRYZw?oc=5)
-- Date/recency: Tue, 01 Dec 2026 16:39:10 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 7. Vogue Business AI Tracker
-- Headline/title: Vogue Business AI Tracker
-- Source/platform: Vogue
-- Source link: [Vogue](https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZjdHNXA5d2R6TzFwTW9Ib3dIX0IyUWprZ1QzSWtnSmdZVms3aENwcTJkaHJxOEVDWUNkX3NZX2pDbkNUa1F1Ui1sZHlJUDgzR185TmhLVElfX3hzUFlBMnp2eHpPQkgzcU9rVkhaUExBY0doaHNn?oc=5)
-- Date/recency: Tue, 01 Dec 2026 10:00:00 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 8. How autonomous agents are reshaping software engineering
-- Headline/title: How autonomous agents are reshaping software engineering
-- Source/platform: blog.google
-- Source link: [blog.google](https://news.google.com/rss/articles/CBMingFBVV95cUxNN3F4OVVCQnVrb2U1bGRVak5kTWFybUV6SHlpM0FUaUdBMjBMamdPaTRjbExreFlIa1BsR2d0WFJONVUwZUlqOHA4Z2w5U1NDQTd2WHVqalFNb2NHcHZUQVpqcUNqU2g3SUlyRWNFY2NZTTdzZUEzN25OdXd6Q213VDBJMDl3Qjd2T3lzMDhSLUsxQlZJYWstQXlfT3VXQQ?oc=5)
-- Date/recency: Mon, 30 Nov 2026 20:23:04 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 9. Apple adds Siri AI to HomePod mini 2 with new software beta
-- Headline/title: Apple adds Siri AI to HomePod mini 2 with new software beta
-- Source/platform: TechTimes Vietnam
-- Source link: [TechTimes Vietnam](https://news.google.com/rss/articles/CBMikgFBVV95cUxOS3dnbHV0X1AxR0g3SnlPdF90NnpXSDVRNHZjY3Y3dmc3c2xWN1RhLXBnaFZfRmJjZmF6bnlvZy1XWmUzNk9aeC1TN0pSTlhmdFEwRUoxX3NRaHk4aHRaY2dfTElYOXpCa0UtM0lBRjRlWS1nYzJ2WlZrUzFLODRxQWwxbGFzOXJKeldCSk1kVWtWUQ?oc=5)
-- Date/recency: Mon, 30 Nov 2026 23:04:22 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 10. Sakana AI’s CEO says its homegrown models are about more than Japan’s natio...
-- Headline/title: Sakana AI’s CEO says its homegrown models are about more than Japan’s natio...
+### 3. India leads Soket’s $27M round after VCs balked at its AI model ambitions
+- Headline/title: India leads Soket’s $27M round after VCs balked at its AI model ambitions
 - Source/platform: TechCrunch
-- Source link: [TechCrunch](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkRrN3NWNzFEeGh4eV9qTXBneUxzS0JCN2FJOEY3bnhfN0JIajJDWGszRGlxWEV3UGFTekFmajVLQlFPekZUYkhWWXhQNUVaUG8wNkZZY3lXdDZQTzEwN0wwUzVyWUdKaDBZUTlGWjAzM2hhT1BEV2hJeEtaa213VGpzZk5GQTl5eWtkdGNQZ3hJUHhNZ3NPZHlVQWp3YzNCdC1LX1psUXlNdnYyWFR1Ym9neUt6M2pySnZMcg?oc=5)
-- Date/recency: Sat, 28 Nov 2026 14:00:00 GMT
+- Source link: [TechCrunch](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNldoQWR3ZUc1X185amtkYlBLYkJ1c2tFTFRJd1cwMGxGUjVCVEVDN2ttenZXdnFkeEphOEdGZEZqRmZXWjljYjFZNGsxcmxScVpYUFlQVkZ4R2dRWEc1R2x3ZXNGZzJYMkVrOXBuOVVXVXk4ZG1kaHQ0OG1hWXdieWI2VGRKSE11RGFLSnp0V1Mwa0NhU1RrYVZjR2RpZ1R3VjRQOWlHMA?oc=5)
+- Date/recency: Tue, 01 Dec 2026 08:30:00 GMT
 - Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
 - Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
 - Engagement signal if available: Public news/RSS pickup
 - Category: AI news trend
 
-### 11. Mistral Targets Automotive Sector With New AI Crash-Prediction Model
-- Headline/title: Mistral Targets Automotive Sector With New AI Crash-Prediction Model
-- Source/platform: WSJ
-- Source link: [WSJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkVpYWdiZmhXX2kzZDIxdkFpRkg1eVowLUVlam9PUnRmZjFWYms1dWNpLXkyRC14Z1hOTExJUnBDb09NX25UMkt6clF6QzdPSGZQVTh0Ri04WnUyeTMtR3YtMTZZcmhHSkk5NEI2dVE5NFlDRVRNZHZ3V2tIWUdETHZ5VloxbUltRkpCWW90QjVZMDdlMTBUamgwTFpDMzBGeDJwbnlSTHE?oc=5)
-- Date/recency: Thu, 03 Dec 2026 14:25:00 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 12. AI Customer Support Startup Decagon Tests Investor Interest at $6 Billion V...
+### 4. AI Customer Support Startup Decagon Tests Investor Interest at $6 Billion V...
 - Headline/title: AI Customer Support Startup Decagon Tests Investor Interest at $6 Billion V...
 - Source/platform: The Information
 - Source link: [The Information](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJjTHNMLV9YMFY2Sm5xdnBmOGx6bUhxQnJpdXR0YnRWLUFCX252ejd6MVpXYWFxQWxpdERmRjY0azhFYUtaNWJPeDdkbW0wbktzQlYxYWFPajREMnZIVGt3NnJESDFTVUVnM3c0RERNdlN5dUtSdFNBOFlTTnI4SWtOQjJjZWx6WjFiV3BhclhOQi1aTEtnSnNSV3RsSmJjUUFPaTZyNnp2bDVMWXJyR0Rib01LcGRqSGRXSTB4c0RiakFndVVfUTA2ZU9XcWxJdFVxaS1yc0wzeW4xMUEyNGFwT3pjX0JN?oc=5)
 - Date/recency: Mon, 30 Nov 2026 15:01:00 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 5. Nvidia-backed Sakana AI CEO says foundation models are among history’s fast...
+- Headline/title: Nvidia-backed Sakana AI CEO says foundation models are among history’s fast...
+- Source/platform: CNBC
+- Source link: [CNBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUzhhQVJTY292aVpoZ3dZQ1Rib2h0NzVZcDQtbW0xZmpzU01qVk96WVJVOHl4a2Jwdm5pTDcycXp5eVQ4aE90dTdqcmdCM1hwMUFXZWE1SHdJcGVKYmF0Q0ZFY1F0b2ltSWRjOTVmT09DLXRPWWhJOC1USXBGMnhub0dUWkVFOXVsYWfSAY8BQVVfeXFMT01aRmV2WVRWelo3aVpGVVpvMkxUTTF4TzMwcWZ4WWYwbVF6eUh1WkRWOFBSX3dISTV0eVdJdU1ZZ1B2a2ppaHgzM251R3ptY0Z2aG1xNzROaG03MDNabFpKLTNfcjhXWTB6c295TUstbUZUZXNxcVFqX3VtbW53Tkg0cllESHBmaDVoZGhvWmM?oc=5)
+- Date/recency: Mon, 30 Nov 2026 07:20:26 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 6. Indian Government Leads $27 Million Seed Round for Sovereign AI Lab Soket A...
+- Headline/title: Indian Government Leads $27 Million Seed Round for Sovereign AI Lab Soket A...
+- Source/platform: CASRAI
+- Source link: [CASRAI](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWxKYm45VHo5bHZCVkwtaEg0Q0J4aU5VUURNdGdGMnZ6NFpxNl90WFhwUnRraWRjMVN6eFV1MjRXUkdHWWtYQk9NVFVuZzFaUm9hVE8wQm84N214UUZBX3NWUXhqZE5XR3VmNWpjVkw4MUplNzZOQjl3RTlIalAzTE9iS3h4dWVPR3c?oc=5)
+- Date/recency: Tue, 01 Dec 2026 19:22:25 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 7. Rocket to Shut Down After Investors Cancel Planned Funding Round
+- Headline/title: Rocket to Shut Down After Investors Cancel Planned Funding Round
+- Source/platform: Unite.AI
+- Source link: [Unite.AI](https://news.google.com/rss/articles/CBMijwFBVV95cUxOelRYcVBTcTMxUHRmS3MzRjZIaHlCWVRJcjRMTEptSGJyQmllbWV1Qk5Ib0p6V1VOdXB4cWRoY0ZUMUVaRWZUMUFvTUc5a2dMbVh5RkZQSHNfdkpDOC1QM0V5SDJVOE5rOU9MQk5sa1J2TldHZHFGOFNRaEtqY3gwaUFFMmd6enFqNTJkRVNFRQ?oc=5)
+- Date/recency: Sun, 29 Nov 2026 15:56:04 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 8. HPE says its own finance team cut AI token spend by moving off public cloud
+- Headline/title: HPE says its own finance team cut AI token spend by moving off public cloud
+- Source/platform: Startup Fortune
+- Source link: [Startup Fortune](https://news.google.com/rss/articles/CBMipgFBVV95cUxOblhEZ0t5dEJxNnNFNFpmdkNjbDB4ZV9vQjZBQzFpNVpZZm5EclV1QWpKNTdpTFk1WUhzSmxhcXFoMGRTQ3duM3ZlYXdCVEpYWElOUk95VHp1MmdfQ1NFNE05amJoYjJjeXpsMjAyZnM1WXRJaVlrVTU0dmZYLWdYWWRoYUN1RUo2MjFqR1JDajFQSFRsVVNOb2pHT3RKaW4xYnc1WU5B?oc=5)
+- Date/recency: Wed, 02 Dec 2026 18:31:53 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 9. Moonshot AI’s Kimi K3.1 Pro matched a US model just 93 days after that mode...
+- Headline/title: Moonshot AI’s Kimi K3.1 Pro matched a US model just 93 days after that mode...
+- Source/platform: Crypto Briefing
+- Source link: [Crypto Briefing](https://news.google.com/rss/articles/CBMidkFVX3lxTE1IbVNFemNPWW1DbW0tb3ZFYVZZVTF4dkZmMHhTOWlpaTRGR0dfUVFmek9yQkIzQ0xXOXBrM3NESEJzLWJmdzRWU2dCdVZmV0ZsTVRjTjdhZ3VWWVJHRnRvZmRxYk5NOHlLZEYtNEdfQ05FUjVxWkE?oc=5)
+- Date/recency: Fri, 04 Dec 2026 02:41:28 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 10. DeepSeek May Limit Open-Source Releases Citing Safety Issues
+- Headline/title: DeepSeek May Limit Open-Source Releases Citing Safety Issues
+- Source/platform: Bloomberg.com
+- Source link: [Bloomberg.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkNZVXlUaEdHel8zVXAtdTNrV21JOFAzdUZNa3h0MWFGS2VXeS1IZ1pFSGF2Y1dIZDEyYThkcERkLXNLcTFXbUJqRDJpS1VMV0xRYkp6WUpKZDlOYjFIS2pCV3E4aDA1cEVORnp3alJ1M3g1QUtSN0w2LVgyOTBYQkRwU2R5d2Q0ZWtnY1F2MlFKUVFZdnNKNGxxZmk2VjlGbW1IT1dwbDA4eWpPUGhKYg?oc=5)
+- Date/recency: Thu, 03 Dec 2026 15:29:15 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 11. Microsoft’s M12 invests in AI platform Model ML following $250 mn Series B ...
+- Headline/title: Microsoft’s M12 invests in AI platform Model ML following $250 mn Series B ...
+- Source/platform: Beinsure
+- Source link: [Beinsure](https://news.google.com/rss/articles/CBMib0FVX3lxTE9sbFVfUGNuRHRfUjR0b2NtSUhJVFQ0Z0JGN1lzYUtuTG9MMjF3c0pQSnU2WFBlLTJIcFZySVhJbF9TZWtPSzB5Qy1xS0NYT09mMktaTDNQeDFWMWFwS0cyMzhiYmVoSml4UUtra19qSQ?oc=5)
+- Date/recency: Wed, 02 Dec 2026 19:01:22 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 12. AI Insider Funding Pulse
+- Headline/title: AI Insider Funding Pulse
+- Source/platform: AI Insider
+- Source link: [AI Insider](https://news.google.com/rss/articles/CBMid0FVX3lxTE85dmF0dnNLTEwxNnh4UmRYWFhrbFVlRWd5UGxpUTdCczZvUVhKeFRsV3ZjSmVEN29YamN0QWtEMGtZUWNMSmdaNExhWEhEaVRDLVk0dHpRc0hha1VkTkxkTG1CREVfWFRtdlk1dUZnNl80MTNPU0xr?oc=5)
+- Date/recency: Mon, 30 Nov 2026 07:58:37 GMT
 - Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
 - Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
 - Engagement signal if available: Public news/RSS pickup
