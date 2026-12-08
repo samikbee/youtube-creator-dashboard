@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:13:16.335Z",
+  "updatedAt": "2026-12-08T06:58:16.334Z",
   "dataSource": "youtube-data-api-cache",
   "privateMetricsAvailable": false,
   "channels": [
@@ -11,9 +11,9 @@
       "url": "https://www.youtube.com/@Zero_Known",
       "topic": "World Mystery",
       "subscribers": 9,
-      "totalViews": 10476,
+      "totalViews": 10477,
       "videoCount": 35,
-      "views28d": 9621,
+      "views28d": 9622,
       "likes28d": 198,
       "watchHours28d": null,
       "videos": [
@@ -459,8 +459,8 @@
           "thumbnail": "https://i.ytimg.com/vi/9U8dwAZEnp0/mqdefault.jpg",
           "publishedAt": "2026-05-26",
           "duration": "0:27",
-          "views": 316,
-          "viewsDelta1d": 0,
+          "views": 317,
+          "viewsDelta1d": 1,
           "likes": 15,
           "likesDelta1d": 0,
           "status": "Public",
@@ -637,11 +637,6 @@
     }
   ],
   "history": [
-    {
-      "date": "Oct 24",
-      "views": 10632,
-      "likes": 209
-    },
     {
       "date": "Oct 25",
       "views": 10634,
@@ -851,6 +846,11 @@
       "date": "Dec 7",
       "views": 10638,
       "likes": 207
+    },
+    {
+      "date": "Dec 8",
+      "views": 10639,
+      "likes": 207
     }
   ],
   "weeklyHistory": [
@@ -886,7 +886,7 @@
     },
     {
       "date": "Days 43-43",
-      "views": 10638,
+      "views": 10639,
       "likes": 207
     }
   ]
