@@ -1,7 +1,343 @@
 {
-  "updatedAt": "2026-12-08T06:58:15.593Z",
+  "updatedAt": "2026-12-09T05:16:58.437Z",
   "maxItems": 1000,
   "items": [
+    {
+      "id": "2026-12-09-ai-1-update parents seek court order to r",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 1,
+      "title": "UPDATE: Parents seek court order to remove Gemini AI from Google’s educatio...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "EdSource",
+      "links": [
+        {
+          "label": "EdSource",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS2w2LTlMbDV1aG5pWl9Ha3JoQ0oyT05BNlg2VDNkM0ZxNXNZbXl6Tm1qQnFUTEhIbk9GUEdwY2NOQkpFSU9oNk93bXlnM1FGX1VtTVNybVF2WHdzY0NqN2tzSjhaaXdpOUJTZ2VBRldyWGhxbURycFVZV0E0ZmhxdkM2Rmk2d0g0dEtvSnNSMm1QaEdKRjlWRnA2WGRQTlYycW96WWJtNy03dWs?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-2-how enterprises are scaling agentic ",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 2,
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Google Cloud",
+      "links": [
+        {
+          "label": "Google Cloud",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2thRUt6bGdLX0pFYTFseVFCUFlUZHhNN3o4cGdlTmZlc1BiZnBfSUl2T18xTHJkaUFrQnYwWVVNRXdiUm1OaW9acGJhd3FvZjl0RUljZkFTalktN3dOVV9jcHY1T2l4a2I1bDdJUjRkTXl5clhjeTd2b3lZTEJQa1UzajZrc19IMk0tYlJQUzVfaHloeUNJdlQ1aHR1OTRsZ2QtcktLZ1c1YVRiM25Z?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-3-salesforce and openai introduce chat",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 3,
+      "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 ...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Salesforce",
+      "links": [
+        {
+          "label": "Salesforce",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXJ3MjZ4Nm5TTjZPemtQSzFVLTNXQWpRM1BRMUFiRHZmNExDNUVtWkJ2WjZlNmZ6NEVZY1R5aUdEcjNSSThhZnNxa19qblFYS2pMVlk1UDRTTklIam9VenlfWC1qdFhkZ0tGNGR1ZXdrV3hob25UM0tRY3hwbHNtdG1lbktlVTllLVJrYw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-4-are state ags building a new theory ",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 4,
+      "title": "Are State AGs Building a New Theory of AI Product Safety? What the Californ...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Regulatory Oversight",
+      "links": [
+        {
+          "label": "Regulatory Oversight",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNUUtblhCbk9fR1VQNml4MFV4cVlvVDlLbFZvel9iRmlEbWM3TS1hM2plZ3JuNE14R2M4UnpEbVhZYnVDZDFGRWdVNzZOQUJTd2diRW5Tc2txY3VBMW1KU0FzdUdmTl9mN0tSd2VFM1RzRC1NaTZ2UW9JX09lcnJJVHJuejY0enVoR2R0SG9WSnd6LV81djBGYzhjZGxqX0FIMXZnZWxQekNFa1VlbWpfRldGRWdSQldhbXpmNTMwOXc0Nzd2MUlnWXhna2tXblh3TGowWERpSWFjQUhtQU5XaUZzd1c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-5-as lausd curbs google ai tools paren",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 5,
+      "title": "As LAUSD curbs Google AI tools, parents sue to keep Gemini out of schools i...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Los Angeles Times",
+      "links": [
+        {
+          "label": "Los Angeles Times",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzFpOTJJdFlNV0ZjbTZfTXgtYUU4UFhfR0htNWZ0djRWNkptbDFvUzJzRUJlcmRBS20zb2V0QzlKamo4d2lhTC1veVFpa0VfSmxuamh2NjNlZ3A4TWVwbUpVbXFlLUdTR3F3RXhTTWY3dkhFY0xsak9EZXVKU1MxckQtby1vbU84bzU5N2JINUdkWDQ1OGNj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-6-introducing nano banana 3 and a fres",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 6,
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "blog.google",
+      "links": [
+        {
+          "label": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzBUWnZQV0JzZW8xT3l0MTVaNW9jU2pRU09oZWxVLTBoLTJobEVTZW5jXzRabHQwWmZ5WUJHWUFoU2NfcEY2QjZkb1VWZ0tvRk5IcHhacUdJS2tBbmJHMkg5S0RqOE5heGxTXy04a3RDRmJRT0Rlb2VocGVGWnVKX0l0S1lmR1JHOHhj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-7-who s suing ai and who s signing lat",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 7,
+      "title": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for ...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Press Gazette",
+      "links": [
+        {
+          "label": "Press Gazette",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-8-introducing nano banana 3 precision ",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 8,
+      "title": "Introducing Nano Banana 3: Precision and control over every image, at enter...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Google Cloud",
+      "links": [
+        {
+          "label": "Google Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWZObHR5WlUtZnVCUmRkQkRVay1ONFRpSVNUTHpQZ3Q0WkFfNnNFZzF6OFh1ZnRPMHlINktvZVBsSHU2dEVJSWNtdUxUX2x4UmJqU3RicTF0RGxsbVFDS2syeHRXejhGMTlPT09SMUdoQ2c5OFNUSEFrTjYyN01XR2FtTFg2czlHUmx3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-9-nano banana 3 brings precise creativ",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 9,
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "blog.google",
+      "links": [
+        {
+          "label": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-10-perplexity builds and secures ai sea",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 10,
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "OpenAI",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNE5XMFFaVWhteUozTHhVNzR0WkFsTEFUTm1RQ3NSQ1FvVm85OHV6ZTBXbkswc2gyaFJCY1VPOXFoajNpVTk2VFZiLVp4Uml5SkNlVmtmdlBvR1F2c0pBRDRkQVI1VGtROHUzaUkyaVZKSlFGSHk3dUZSVHlnd0NLYlVYTUMxd0w3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-11-openai and salesforce expand partner",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 11,
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to C...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "OpenAI",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR2FaTHd2QkRXLVRNWTV6MGRXNjQyY0ZCU19oVXNaOERtMThDRVpGZzNvam9KVmRMclIxbm9XYmFYRW4zRUlCY01vMEFmRVJLeGdMdEtTNkFwY2hOaFV0eUd5NkdUOTNCeXp0TTFSaw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-ai-12-texas parents sue google over ai as ",
+      "date": "2026-12-09",
+      "type": "ai",
+      "number": 12,
+      "title": "Texas parents sue Google over AI as lawmakers call for an investigation",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "KEYE",
+      "links": [
+        {
+          "label": "KEYE",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMXVhZ2RtQ2hEUk5McTd3Ui1xNXBZQndBR3doX1FjNnk4bE9vZFJDUkdYWW5wZTlsV0JtejdxRTJ1NXg1SkM3QWppX1N3SWpyRjdYNmIwOFcyQ0E3QUtzbjNvQWRua1d1aElNOVBWRk5rY2VERDVSZm9VWml5QVVTSUN5MHpwYi1UeUhrbHdDRG1fc3FMcEZsSGJqa3NKcU55MEk5WmVCMA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-video-1-photos ancient maya tombs unearthed ",
+      "date": "2026-12-09",
+      "type": "video",
+      "number": 1,
+      "title": "Photos: Ancient Maya tombs unearthed in Guatemala reveal more than 90 skele...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "FOX Weather",
+      "links": [
+        {
+          "label": "FOX Weather",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblJZbUszamRiVnZ4bXdlQVlrZ042MlFfLXN2ZjdQcEZ1MXRlT3ZqLXZiVTg0X1lHX0JINy1MWUJMbG51SzdRY0wwTnZtNUgyRm9WMXdGZks3R3pheGJzLUhPOVh4eVNzVW5VaGtPU2dSY2lGRmxRa1ZnY3ZGc19FZHZSam53dFJrTHYzOVF30gGTAUFVX3lxTE42cjVOakRIZ05qTnZKRjhzSFVBdGFRczRUVGxyNUpINkFCd2tNUVgwaTAyOGoxNHhLbC1jNVg0V1pJUzlnTG1GcVpWOGFQZ3kwS2VvcGJtUnBOb2dublFfeW5Xb1gzMjUtRnpYa09aZlI5ZHB2S1hJcjNMNFdWZEpzbDg2VTE3dGNTMHNvSzEwZVFBbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-video-2-is this the lost tomb of alexander t",
+      "date": "2026-12-09",
+      "type": "video",
+      "number": 2,
+      "title": "Is This the Lost Tomb of Alexander the Great? A Controversial Discovery Off...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "The Debrief",
+      "links": [
+        {
+          "label": "The Debrief",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcUt0akJDcnFCaGpFRXE0anJhek1oNWRFbUFKSUdraHZ3bGlabDgxN3UwUnB5M00yXzVUNGhYdk1wSlcweVdSNExtSmNydS1xRW5nYmVlTzVYTzVOWHl1ZlNOWExmZXpGS1FoOGlFVGU1S2hJZW5DNlJZSUZ0dUJQenc2Nk9xQVV2Q2NnYnZhNDB4dDl5bndybXlMMHA3WmEtR1dieURfOWY3MTR6SHg4alRDeENfaEpYeXZGRU5VRldvSWxXcHNBM3BmcFNjeU5rb1l6eWdFZUNWeUw1dDN1akJhbzh1am5HOWFsdERB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-video-3-archaeologists unearth two ancient r",
+      "date": "2026-12-09",
+      "type": "video",
+      "number": 3,
+      "title": "Archaeologists Unearth Two Ancient Royal Tombs That Could Rewrite Maya History",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "ZME Science",
+      "links": [
+        {
+          "label": "ZME Science",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vNGFOODVWaXZYTmxGLTdGWXlGT2xmdHpHZC1MYm4wdW5VSmg5WlFVMmRWbUxuazA4aXdHekN6OWY1TW1vbDRmelh3b0x4WjBadEF3ajNyMFhONElUb1pLR3JvdHZiOVF6ZTFFQnFB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-video-4-archaeologist claims she may have fo",
+      "date": "2026-12-09",
+      "type": "video",
+      "number": 4,
+      "title": "Archaeologist claims she may have found Alexander the Great’s final resting...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "The Independent",
+      "links": [
+        {
+          "label": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjZlVDktU0xoc0Nhb25kMmY0TzVkNFpvZmk0RjZodTN2cEpvbEdsNXhDSW9fYWk5VGFoLUxHR0ZVMHdlV215Z0JSd1VvYUZNY0dlbV83cVBRcDdDa0FSRF9QQkdkbWJkalpQNUdqUkJicnpNMjBiMFR6ZWcwZE05c3QxMGtaVGtVTE5ld0JPZVpNaDUzYTZpUw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-video-5-archaeologist claims she s uncovered",
+      "date": "2026-12-09",
+      "type": "video",
+      "number": 5,
+      "title": "Archaeologist Claims She’s Uncovered Alexander the Great’s Ancient Tomb, Mo...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "People.com",
+      "links": [
+        {
+          "label": "People.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVl9lc25hNl9oUWt3aTNid2NPMTRZTlpRTXZvLTRVS0VLTWZ0MUQ3OTFlZlc5ZFVrcVRHR2hTb3VVZFlPRkxBd21kbm96cnAxMjU5QjBrTFg0a2tXOW92c0tGQXJkczJGbnIyd3QzUkZVakdPNXV1QXBpdXVCQTJIVkVZLWJHUlF4LUNXaWI2czF0N2prMVJMcklOaEpNbkRLRUt0ZmNkU3h6LWJSemNGejdnN09zN2c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-video-6-archaeologists have discovered two m",
+      "date": "2026-12-09",
+      "type": "video",
+      "number": 6,
+      "title": "Archaeologists have discovered two Mayan tombs in Guatemala that had remain...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "www.unian.info",
+      "links": [
+        {
+          "label": "www.unian.info",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY3dLbHZsNWVKNUxXSHBSSmg2cjItT2ZiZkZYSDF2R1FJdGluNWF0eHhLRmx2d0RFSjF0VkxuS0trOUx6TklmRkVDdnVvUVBUQ0RaSXh3RVM3YzA3b052aHQ4S3RpakRHZG0yYzlKdHlpTHl6RlgxRmpSbHplOWxyRm9xVDZNZkZvUDJQWGRSZDE4MDNSWWNxd2MtVXNUVFU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-video-7-did they finally find alexander the ",
+      "date": "2026-12-09",
+      "type": "video",
+      "number": 7,
+      "title": "Did they finally find Alexander the Great's lost tomb? Archaeologist claims...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "The Times of India",
+      "links": [
+        {
+          "label": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOaGt5aDJJaVJwVkRzdDNKU0xkUHpmNmdKSURJM0pZTlo1R1JwNjN6SGo1Tmx0dHF1d2pycHF5dDdLX293N2FNQkRheXFBNHNjZEJUeXFVUkE4WlA1bGR0cUNJNnpFa1kwRUk4TXV5STA5SDBoNVZHdFpBMlpwMWVGbkZtOEc5Z3B3YmhLYkpLRXRWVmJvSFk5Mlhlb0VXSG9KS3RhakJULUJlMy1jZGdpcHQ0NWMxR0tBeDFxSEpnNWIwY29scXgwSFdxaFFWaTZ0SWJWbU9nbUJmZXI1cTNSQ1luNXIwamJlX2E1RDdPQVdPMHI5MU9oTmQzZEtWYlJEb3NGWklMbUdjX0Q0TGRPN1Bac0NMT1lCbmpNc0V30gGjAkFVX3lxTFBhZmpxb19XMzJYNG0xUTZrRmpGOEJ3a25mTElPOUhqbnctZW84NC1UT015cEtqU2FXWEhHR2xFeW1GUjZuWFJwR0tkdW1reFp3djI3anlzcVJLLXFFSTI2YnB0a0hBN3F2N3NIMEhSXzBBVl9DZmR0M1JZNkdveFRuMkNDZ1RaRldFZzVRR3A4b2F3VmhuZC1ZN1NoUnhodFY0ZURhVWhOeVFtOFlDTGZIeHhSUTRtSWktSmlUTTRhUzA3YVZnQ2hxU1FQdFNINmNHWnZrX3FXRUQ4amxoZFJMa0dwcFpuREFRUm8xU1JBWFdoN0d0V1pqdEJybVRZeVp6R3RWN2FVQ3NUYmJFYjBjeHhISUt2bnVudVJYdTNDajVQdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-video-8-has alexander the great s 2 300 year",
+      "date": "2026-12-09",
+      "type": "video",
+      "number": 8,
+      "title": "Has Alexander the Great’s 2,300-year-old tomb finally been found? Greek arc...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Moneycontrol.com",
+      "links": [
+        {
+          "label": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOOFpXRkxZWWRleWdmal9JNm5TeDJqaklMVm04ajUzYUZBM2o0clJEZ1ptelVlczk0OHVWaTFQbzRzYnkyeF9DTXpxMTlFa052MW1IeFJEUmVlMk9OdkVTWUNUQmJob1FZUHhlYjBIUDFTdE5PTDRWVDJ5MEJmS0V4TjVEeHk3QWNWam1sbHJrMi1EMF9DNGlCZDlnREYybjFTbUxzR2psUHNKVDJtOUJzWm1MUHhxUjhGMEhmbk1hMnlaZHFmN1RXLVFWbzJoV2FfX2J2U1JYbVQ5WmJRb0NwVlNCOTc5Sm10SlBienVxVjhFX3NXWHZ4aFV5SzlDcGpieDl0TkVn0gGLAkFVX3lxTE9OMW5MTVlzQVJHNnhHcGVidEw0UnprRFFxQVhfbGtNLTA2Rnc4WlhQdDNoQzlPX1dwaG9xYkhrSlduanJ2YnROZ0FRVHBOeGR5Y0VGUTZ1c0gwal9pNUZycTVDcVRiYlFtUm5DTFA3UFhfMTRfU1pvNFhoS3lndS05X1dzTlJWaUt1SUtybG1Cb0tBaDdmMkxUTi1TbjA4d0xLSFA1b0hzVFFuamFLcGgyTjNsS1FjN3l3R0hBWDVteGw4YWd2T1ZLaHg5ODh2UnlUcHRKQ0VnNzdBYW9ZeU5MRjhEZFMtNWtGX0JoRTF1V3h1SzZPdkNRUF9heUJCX3pObzRfT3laVDBBWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-video-9-archaeologists open a 2 200 year old",
+      "date": "2026-12-09",
+      "type": "video",
+      "number": 9,
+      "title": "Archaeologists Open a 2,200-Year-Old Greek Tomb Hidden Beneath an Enormous ...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "ZME Science",
+      "links": [
+        {
+          "label": "ZME Science",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXRibTJSRUJXaUxQcjlGbllSX2ViWTA1ZU45WUNMQ3hlZ3FiME9IdVAzcDF5LVR0S0Z2X19VTVF2U0RVaGFMbmdma21CQ25XZ3ZFUWRuZkxTT2NBVmp2TnR6Y0V5M3NJUEwxN1RjaldKSVdHRms4YnlBN2thM2Vqa2dLQ2RIREs2Tk5R?oc=5"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-ai-1-us parents sue google demanding remo",
       "date": "2026-12-08",
@@ -19,22 +355,6 @@
       ]
     },
     {
-      "id": "2026-12-08-ai-2-salesforce and openai introduce chat",
-      "date": "2026-12-08",
-      "type": "ai",
-      "number": 2,
-      "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 ...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Salesforce",
-      "links": [
-        {
-          "label": "Salesforce",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXJ3MjZ4Nm5TTjZPemtQSzFVLTNXQWpRM1BRMUFiRHZmNExDNUVtWkJ2WjZlNmZ6NEVZY1R5aUdEcjNSSThhZnNxa19qblFYS2pMVlk1UDRTTklIam9VenlfWC1qdFhkZ0tGNGR1ZXdrV3hob25UM0tRY3hwbHNtdG1lbktlVTllLVJrYw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2026-12-08-ai-3-us parents sue google to eliminate g",
       "date": "2026-12-08",
       "type": "ai",
@@ -47,22 +367,6 @@
         {
           "label": "The Guardian",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVpUcGczaEFsb08tbGtyVFhSTFJTekhQam5RZ0lHWkl0T2l5V0pSNDdpcjNoVWRiY3B2NHEzTXhKeUplbVF2amVtZjBlWVNBQjBKcFNuN1A3ZXBxbE1DVjc0NHpVMmIzaDhjbTdWVF9tNDBjcG1lVDJWZmc3XzJxc0dOOA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-ai-4-are state ags building a new theory ",
-      "date": "2026-12-08",
-      "type": "ai",
-      "number": 4,
-      "title": "Are State AGs Building a New Theory of AI Product Safety? What the Californ...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Regulatory Oversight",
-      "links": [
-        {
-          "label": "Regulatory Oversight",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNUUtblhCbk9fR1VQNml4MFV4cVlvVDlLbFZvel9iRmlEbWM3TS1hM2plZ3JuNE14R2M4UnpEbVhZYnVDZDFGRWdVNzZOQUJTd2diRW5Tc2txY3VBMW1KU0FzdUdmTl9mN0tSd2VFM1RzRC1NaTZ2UW9JX09lcnJJVHJuejY0enVoR2R0SG9WSnd6LV81djBGYzhjZGxqX0FIMXZnZWxQekNFa1VlbWpfRldGRWdSQldhbXpmNTMwOXc0Nzd2MUlnWXhna2tXblh3TGowWERpSWFjQUhtQU5XaUZzd1c?oc=5"
         }
       ]
     },
@@ -95,22 +399,6 @@
         {
           "label": "Yahoo",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnZHRXZMOWhBc0JQcndSZXh6cjlhS3AwN0lpS0FVb0xtREtaTUZFaGpEWWM4X0Y2TFF0bXcyLWZqa0FBWmlhU0UzSGx1QVBpU05haHROVHZrVm1pal8yNFktODNmbS1Xb3o1TVhUeWo0dXQ4dlB3cVlpYzVseXlJbUlheUlmMng1SWNuS0ZB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-ai-7-openai and salesforce expand partner",
-      "date": "2026-12-08",
-      "type": "ai",
-      "number": 7,
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to C...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "OpenAI",
-      "links": [
-        {
-          "label": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR2FaTHd2QkRXLVRNWTV6MGRXNjQyY0ZCU19oVXNaOERtMThDRVpGZzNvam9KVmRMclIxbm9XYmFYRW4zRUlCY01vMEFmRVJLeGdMdEtTNkFwY2hOaFV0eUd5NkdUOTNCeXp0TTFSaw?oc=5"
         }
       ]
     },
@@ -227,22 +515,6 @@
       ]
     },
     {
-      "id": "2026-12-08-video-3-photos ancient maya tombs unearthed ",
-      "date": "2026-12-08",
-      "type": "video",
-      "number": 3,
-      "title": "Photos: Ancient Maya tombs unearthed in Guatemala reveal more than 90 skele...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "FOX Weather",
-      "links": [
-        {
-          "label": "FOX Weather",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblJZbUszamRiVnZ4bXdlQVlrZ042MlFfLXN2ZjdQcEZ1MXRlT3ZqLXZiVTg0X1lHX0JINy1MWUJMbG51SzdRY0wwTnZtNUgyRm9WMXdGZks3R3pheGJzLUhPOVh4eVNzVW5VaGtPU2dSY2lGRmxRa1ZnY3ZGc19FZHZSam53dFJrTHYzOVF30gGTAUFVX3lxTE42cjVOakRIZ05qTnZKRjhzSFVBdGFRczRUVGxyNUpINkFCd2tNUVgwaTAyOGoxNHhLbC1jNVg0V1pJUzlnTG1GcVpWOGFQZ3kwS2VvcGJtUnBOb2dublFfeW5Xb1gzMjUtRnpYa09aZlI5ZHB2S1hJcjNMNFdWZEpzbDg2VTE3dGNTMHNvSzEwZVFBbw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2026-12-08-video-4-a 1 200 year old monument fell over ",
       "date": "2026-12-08",
       "type": "video",
@@ -255,86 +527,6 @@
         {
           "label": "Popular Mechanics",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcnhPNnkxalJXSkxhWThicHprdVp2bmlWSTE2X0hPeEtUbTJRcmFSUXJ1TXJfeVdyZTNCNWN3MWVVQ1FqOG1iQXd6cTlndFF1Z0w4RnF5QkpKeXIxWGdsMVJDblV5SG5WV3JNWjQ3UFM4NTM0UVVSaDVqNWhfTGRzTUlpeG5fU1R3TERpbDIzSFRGVjNPeFFxYjhRcHVveHVK?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-video-5-is this the lost tomb of alexander t",
-      "date": "2026-12-08",
-      "type": "video",
-      "number": 5,
-      "title": "Is This the Lost Tomb of Alexander the Great? A Controversial Discovery Off...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "The Debrief",
-      "links": [
-        {
-          "label": "The Debrief",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcUt0akJDcnFCaGpFRXE0anJhek1oNWRFbUFKSUdraHZ3bGlabDgxN3UwUnB5M00yXzVUNGhYdk1wSlcweVdSNExtSmNydS1xRW5nYmVlTzVYTzVOWHl1ZlNOWExmZXpGS1FoOGlFVGU1S2hJZW5DNlJZSUZ0dUJQenc2Nk9xQVV2Q2NnYnZhNDB4dDl5bndybXlMMHA3WmEtR1dieURfOWY3MTR6SHg4alRDeENfaEpYeXZGRU5VRldvSWxXcHNBM3BmcFNjeU5rb1l6eWdFZUNWeUw1dDN1akJhbzh1am5HOWFsdERB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-video-6-archaeologist claims she may have fo",
-      "date": "2026-12-08",
-      "type": "video",
-      "number": 6,
-      "title": "Archaeologist claims she may have found Alexander the Great’s final resting...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "The Independent",
-      "links": [
-        {
-          "label": "The Independent",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjZlVDktU0xoc0Nhb25kMmY0TzVkNFpvZmk0RjZodTN2cEpvbEdsNXhDSW9fYWk5VGFoLUxHR0ZVMHdlV215Z0JSd1VvYUZNY0dlbV83cVBRcDdDa0FSRF9QQkdkbWJkalpQNUdqUkJicnpNMjBiMFR6ZWcwZE05c3QxMGtaVGtVTE5ld0JPZVpNaDUzYTZpUw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-video-7-archaeologist claims she s uncovered",
-      "date": "2026-12-08",
-      "type": "video",
-      "number": 7,
-      "title": "Archaeologist Claims She’s Uncovered Alexander the Great’s Ancient Tomb, Mo...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "People.com",
-      "links": [
-        {
-          "label": "People.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVl9lc25hNl9oUWt3aTNid2NPMTRZTlpRTXZvLTRVS0VLTWZ0MUQ3OTFlZlc5ZFVrcVRHR2hTb3VVZFlPRkxBd21kbm96cnAxMjU5QjBrTFg0a2tXOW92c0tGQXJkczJGbnIyd3QzUkZVakdPNXV1QXBpdXVCQTJIVkVZLWJHUlF4LUNXaWI2czF0N2prMVJMcklOaEpNbkRLRUt0ZmNkU3h6LWJSemNGejdnN09zN2c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-video-8-archaeologists have discovered two m",
-      "date": "2026-12-08",
-      "type": "video",
-      "number": 8,
-      "title": "Archaeologists have discovered two Mayan tombs in Guatemala that had remain...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "www.unian.info",
-      "links": [
-        {
-          "label": "www.unian.info",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY3dLbHZsNWVKNUxXSHBSSmg2cjItT2ZiZkZYSDF2R1FJdGluNWF0eHhLRmx2d0RFSjF0VkxuS0trOUx6TklmRkVDdnVvUVBUQ0RaSXh3RVM3YzA3b052aHQ4S3RpakRHZG0yYzlKdHlpTHl6RlgxRmpSbHplOWxyRm9xVDZNZkZvUDJQWGRSZDE4MDNSWWNxd2MtVXNUVFU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-video-9-did they finally find alexander the ",
-      "date": "2026-12-08",
-      "type": "video",
-      "number": 9,
-      "title": "Did they finally find Alexander the Great's lost tomb? Archaeologist claims...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "The Times of India",
-      "links": [
-        {
-          "label": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOaGt5aDJJaVJwVkRzdDNKU0xkUHpmNmdKSURJM0pZTlo1R1JwNjN6SGo1Tmx0dHF1d2pycHF5dDdLX293N2FNQkRheXFBNHNjZEJUeXFVUkE4WlA1bGR0cUNJNnpFa1kwRUk4TXV5STA5SDBoNVZHdFpBMlpwMWVGbkZtOEc5Z3B3YmhLYkpLRXRWVmJvSFk5Mlhlb0VXSG9KS3RhakJULUJlMy1jZGdpcHQ0NWMxR0tBeDFxSEpnNWIwY29scXgwSFdxaFFWaTZ0SWJWbU9nbUJmZXI1cTNSQ1luNXIwamJlX2E1RDdPQVdPMHI5MU9oTmQzZEtWYlJEb3NGWklMbUdjX0Q0TGRPN1Bac0NMT1lCbmpNc0V30gGjAkFVX3lxTFBhZmpxb19XMzJYNG0xUTZrRmpGOEJ3a25mTElPOUhqbnctZW84NC1UT015cEtqU2FXWEhHR2xFeW1GUjZuWFJwR0tkdW1reFp3djI3anlzcVJLLXFFSTI2YnB0a0hBN3F2N3NIMEhSXzBBVl9DZmR0M1JZNkdveFRuMkNDZ1RaRldFZzVRR3A4b2F3VmhuZC1ZN1NoUnhodFY0ZURhVWhOeVFtOFlDTGZIeHhSUTRtSWktSmlUTTRhUzA3YVZnQ2hxU1FQdFNINmNHWnZrX3FXRUQ4amxoZFJMa0dwcFpuREFRUm8xU1JBWFdoN0d0V1pqdEJybVRZeVp6R3RWN2FVQ3NUYmJFYjBjeHhISUt2bnVudVJYdTNDajVQdw?oc=5"
         }
       ]
     },
@@ -495,22 +687,6 @@
         {
           "label": "Arab News",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGFCekhZZ2VuVjZOSDBxY0dKZW1Fc1VqSGtQTWFHVVdyd3BCWHR0Y2EydllEY3UydEE0Vkd3eWJTNGlpSUtRWTdvVk12bkJ1NEhFWWoxVllTemV2bnUzWVlKY0VzMVdtblVnM2ZnY2NtUmxERkxMUHVNLUdBcHJYWGRqWFlBQVhWMTBHdHNNZ0pUaEdGREVEdHZVcWoxaEtsdFhuOWtfd043cFNNWGxsSFM3QUlSTllGNFhUZ3djRE4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-video-8-has alexander the great s 2 300 year",
-      "date": "2026-12-07",
-      "type": "video",
-      "number": 8,
-      "title": "Has Alexander the Great’s 2,300-year-old tomb finally been found? Greek arc...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Moneycontrol.com",
-      "links": [
-        {
-          "label": "Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOOFpXRkxZWWRleWdmal9JNm5TeDJqaklMVm04ajUzYUZBM2o0clJEZ1ptelVlczk0OHVWaTFQbzRzYnkyeF9DTXpxMTlFa052MW1IeFJEUmVlMk9OdkVTWUNUQmJob1FZUHhlYjBIUDFTdE5PTDRWVDJ5MEJmS0V4TjVEeHk3QWNWam1sbHJrMi1EMF9DNGlCZDlnREYybjFTbUxzR2psUHNKVDJtOUJzWm1MUHhxUjhGMEhmbk1hMnlaZHFmN1RXLVFWbzJoV2FfX2J2U1JYbVQ5WmJRb0NwVlNCOTc5Sm10SlBienVxVjhFX3NXWHZ4aFV5SzlDcGpieDl0TkVn0gGLAkFVX3lxTE9OMW5MTVlzQVJHNnhHcGVidEw0UnprRFFxQVhfbGtNLTA2Rnc4WlhQdDNoQzlPX1dwaG9xYkhrSlduanJ2YnROZ0FRVHBOeGR5Y0VGUTZ1c0gwal9pNUZycTVDcVRiYlFtUm5DTFA3UFhfMTRfU1pvNFhoS3lndS05X1dzTlJWaUt1SUtybG1Cb0tBaDdmMkxUTi1TbjA4d0xLSFA1b0hzVFFuamFLcGgyTjNsS1FjN3l3R0hBWDVteGw4YWd2T1ZLaHg5ODh2UnlUcHRKQ0VnNzdBYW9ZeU5MRjhEZFMtNWtGX0JoRTF1V3h1SzZPdkNRUF9heUJCX3pObzRfT3laVDBBWQ?oc=5"
         }
       ]
     },
@@ -15823,182 +15999,6 @@
         {
           "label": "The Jerusalem Post",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoWEdpeDBMVmVTQk9GUDRnVk1IdzdQaXFVUVRKRVJDOGo5NEFiMmFwUEg4ZlpyWTVmVjNaWTJOenlYbFpRVE1TOHh1dDd6MlRNbEs2R3BTRDhlRmNN?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-06-video-8-treasure huge jesus tomb discovery",
-      "date": "2026-09-06",
-      "type": "video",
-      "number": 8,
-      "title": "‘Treasure’: Huge Jesus tomb discovery",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "News.com.au",
-      "links": [
-        {
-          "label": "News.com.au",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUnJqNUthX2Y0NE5ISU9tNl9jRWV3aG9SVjJuWlVyZXNJVlhqNS0zRlowWWVhVTJ4LVh6SThLaloxX0VkUFBsSXBRcHhNNlhWVGEwNjd0MjlKMElWY1JjUy1rNDVlVHlxR1Vva1Z0TUxEZEpfZFh4UWE3dTA5UWVhNlFEZWRIbWVaSnNhQU1FbDRTRHp4dFA0OWp4NTNsWWxiNnVRZjRGNzYwZXpPYUdYa3paR0FZMTVwSHBCcmlwTWx2NlQ3TnBXOThuVW92S2lYNWw2Y2xQTURUWmptTzJiNmNxeV9yb3c4UDI1c1E3YkNqb0tBbjQzWWVJMFQtUV8xbFplbmZwWlowNWvSAZACQVVfeXFMT0RTY295Sy1IM3lnZENmaHVRbnRUcDlmU0R0LVFJbkQ3X2JpUHRaZGdJTzd2ZmxKZE1JNlk0OGtlWUd0a0ltUnFCWkdBdnFZdmdZQjRESDJHa0pkUXNQWkZSQUREZ2h4TURRTlNSU1Jlb0dReGVIcHZHZm50ZExuXzVhWk5kRThFUWxFNTVjV3RBNVllS3c3T2hsSGdXVUdRTGNBOHVMLTlpM1dRaTJQRmRDa3BmaU5NN0RYcW1xeUhSNmFSa09UQUZWam1EaXRILTRzMk5sREsyNWJ4RzBhb3BWT0JjRE1pS1RyQmdkV1htV2YtTlFxNGEzdDltWUtqTGZsQzlWNlVXQ0JZRzNFM0U?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-05-ai-1-gpt 6 astra a new generation of inte",
-      "date": "2026-09-05",
-      "type": "ai",
-      "number": 1,
-      "title": "GPT-6 Astra: A new generation of intelligence",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "OpenAI",
-      "links": [
-        {
-          "label": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11QUxBUVJLdC1jSmtJbmcxQzg4Qm9yUlNPS3JEMEVBanIyY1FRT2k2R0hBTlNnX2VqcWpTSDJUMDV0TjBJN1VGamlrZzVPZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-05-ai-8-openai astra is a mysterious new qua",
-      "date": "2026-09-05",
-      "type": "ai",
-      "number": 8,
-      "title": "OpenAI Astra is a mysterious new quantum math-solving model",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Mashable",
-      "links": [
-        {
-          "label": "Mashable",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd3puSjBhcy1TRmloVzBfNlA4LWlsUEI5NEVzRk41SDFnVmdTS3Y0eWpuVkR5TkFGZ3N2cHYwYnN5WVVncjlhYWNXN1NmZ1ZIRGNTOWFQeHpmVGgxZGo4SGlLekF2MU5ZQUxDV2puZ3ZRY1dhUG5kSmlfYnBCTERRWkZn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-05-ai-11-create your best tracks yet with lyr",
-      "date": "2026-09-05",
-      "type": "ai",
-      "number": 11,
-      "title": "Create your best tracks yet with Lyria 3.5 in Gemini.",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "blog.google",
-      "links": [
-        {
-          "label": "blog.google",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb0tDakQ1cS1zU2RZTnJTQXpCdkVMR0lPbUVPR0FDclVINm82SXNLVU1rbDJTb2VURmo3TGk3MVNCUXI0aXd1Qm11WGJzemJ1NGVJS3V4STVXQWR0ZGRtclNrM25fMi0wazRxMTNxY2V6NUg2LUttYkR1SmJyTl9QX0lyaHhJZEJaSlU1M2dn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-05-video-5-hunt for musketeer d artagnan s tomb",
-      "date": "2026-09-05",
-      "type": "video",
-      "number": 5,
-      "title": "hunt for musketeer d'Artagnan's tomb sparks archaeological row",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Le Monde.fr",
-      "links": [
-        {
-          "label": "Le Monde.fr",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdmpJVHFUMTBEbTFJRHZsZFZxbnF4b3JLRTFnT2pGUWNESVFfYXJUZnVxR2IwMTMxUTN5SjN5MnhhdUxRNnBlLVBZMDk2bm5henp1T1pkVWtUcmVuMUFtVWdtR25zX0doUHVUZngtZGVjeUJSa1l6ZlVjXzQ1S2V6NXhBemFBaDFiUmdlYlVJNkJ2YllaS3lLTm9JU0pKbVc1RUJSdnNWcmpETDRZTmVuNlNLMFM5YmRzQVUxdVNXYkR0enUyOUFpZkVmMmpFdm5nM2NhOFNHQkJBaGE2X1ZkTnpmRF9PSlNk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-05-video-7-egypt an important tomb discovered i",
-      "date": "2026-09-05",
-      "type": "video",
-      "number": 7,
-      "title": "Egypt: An Important Tomb Discovered in Saqqara, Bearing the Names of the De...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "finestresullarte.info",
-      "links": [
-        {
-          "label": "finestresullarte.info",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWU1kVU5EYWZyMU9GTDl1NF9nTHNjVTk4eUtDbVd5WkltdkNPQmM2bFZVY18tVGlaR29BdWFHdTd3SlR3cmlydE1FeFB2dDVkUnFVbEw2dm42em0yZDg0bzRMQ2lTMkotWGI5MnlObXR5RWY5Q2N0akljXzBHWnFEUU9UZW9vNkMwSGY3d3lMWm1PXzlXa09xcDhWOHJIb0Q5bWdpZHBEQmRWdkRzQTBYaVZKYVpJbWp4VEhNZE1VX2VrOVFHNGJJUUJUTmsyZmpmWmRCS2xpTkIwb3VxemVlVTNGcllUQkNTYjVtaHNSWjdKd09UYmc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-05-video-8-ancient egyptian tomb of high rankin",
-      "date": "2026-09-05",
-      "type": "video",
-      "number": 8,
-      "title": "Ancient Egyptian tomb of high-ranking official discovered in Saqqara - PHOTO",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Caliber.Az",
-      "links": [
-        {
-          "label": "Caliber.Az",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSUpBQXdpY2NTUEpLdkp6cWQ3WV9CeUJtSkpLQmJNRENHazZ6bGFFOEJpVWZ5SFJmaUhDdklGRXRCem00bmtfR2pGRE1uZjdON0thZE9nVWh6d3hxam8tMV9jVjlFOTgwbENCcFdBOFRpWFotNm5oUkNiTHFYZUZORUFieXpSQ3BmTnR1QngxSUhrRXA4RlRPc1AxNA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-04-ai-1-introducing gemini 3 8 flash and 3 8",
-      "date": "2026-09-04",
-      "type": "ai",
-      "number": 1,
-      "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "blog.google",
-      "links": [
-        {
-          "label": "blog.google",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPam1wVmhCUF9BYU11WDFMS1ZOSmlIQUpiTlF6a1RLQlpQZ0R0Y3M5M0hoTExZN0t5Q0FwbTZ5c3B3T2pzWFdZTnp1ZWVfdi1QZmdQeHlHcEFYUFhvbWw4TEdJamNqT3pYZnM3VGU1ckRYVXJWTzRyeXIzb21XT0NscnBqUXZzRW1HcS1lT05IODJOWGp2eC02bDd0ejRIRXRYTXMtbQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-04-ai-2-introducing claude fable 5 1 and cla",
-      "date": "2026-09-04",
-      "type": "ai",
-      "number": 2,
-      "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Anthropic",
-      "links": [
-        {
-          "label": "Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wODA3NURfTHVDbUZnSE12Q3A0TFpvYjhDLU1rT1NVZ2xmM2Z0VWJPc1ZRM0RVVkpIckh6b0ROcXIxTHgzODZWYV9yekV1dTJiMk1KbkVWcThSeUYxcUpDUy1KZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-04-ai-3-grok and chatgpt join gemini in pent",
-      "date": "2026-09-04",
-      "type": "ai",
-      "number": 3,
-      "title": "Grok and ChatGPT join Gemini in Pentagon’s enterprise genAI portal",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "DefenseScoop",
-      "links": [
-        {
-          "label": "DefenseScoop",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16UjRSUWU0dTZMbzg5a3Y5djU1d08teE55Wl9yM0N4ZjhacHFBS0thanQyTHZnN0lQVmNIWjFobV9hMS1xOE9ud0szbVVqazJwa0lIUzF4MVJrWFRMcjFRSU5OUlRIY1JyNXFkbEtrZkwyNDYxVEUw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-04-ai-5-chatgpt claude gemini down what we k",
-      "date": "2026-09-04",
-      "type": "ai",
-      "number": 5,
-      "title": "ChatGPT, Claude, Gemini down: What we know about the AI outages",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "mashable.com",
-      "links": [
-        {
-          "label": "mashable.com",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4bXRac3oxOVlUVU45Y3JvTXhuVkhkX3JPb3BraElNZ0VVeWd4cVMtank0RWZ1QS1DeUtrakdtZTF2SE1LTF9qX0RlRWVfTUxFOF9fR0ZXYUZTbktVWFh3UEJtZGRqOXFkR0lScnhJR3dOYk1Ebmc?oc=5"
         }
       ]
     }
