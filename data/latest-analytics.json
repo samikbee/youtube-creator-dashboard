@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:16:59.091Z",
+  "updatedAt": "2026-12-10T09:10:26.770Z",
   "dataSource": "youtube-data-api-cache",
   "privateMetricsAvailable": false,
   "channels": [
@@ -477,9 +477,9 @@
       "url": "https://www.youtube.com/@MittiMic",
       "topic": "AI News",
       "subscribers": 1,
-      "totalViews": 162,
+      "totalViews": 163,
       "videoCount": 10,
-      "views28d": 162,
+      "views28d": 163,
       "likes28d": 9,
       "watchHours28d": null,
       "videos": [
@@ -520,8 +520,8 @@
           "thumbnail": "https://i.ytimg.com/vi/0Is7ar8EKJ0/mqdefault.jpg",
           "publishedAt": "2026-06-16",
           "duration": "0:31",
-          "views": 13,
-          "viewsDelta1d": 0,
+          "views": 14,
+          "viewsDelta1d": 1,
           "likes": 1,
           "likesDelta1d": 0,
           "status": "Public",
@@ -637,11 +637,6 @@
     }
   ],
   "history": [
-    {
-      "date": "Oct 26",
-      "views": 10634,
-      "likes": 209
-    },
     {
       "date": "Oct 27",
       "views": 10634,
@@ -851,6 +846,11 @@
       "date": "Dec 9",
       "views": 10639,
       "likes": 207
+    },
+    {
+      "date": "Dec 10",
+      "views": 10640,
+      "likes": 207
     }
   ],
   "weeklyHistory": [
@@ -886,7 +886,7 @@
     },
     {
       "date": "Days 43-43",
-      "views": 10639,
+      "views": 10640,
       "likes": 207
     }
   ]
