@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:18:36.120Z",
+  "updatedAt": "2026-12-15T15:13:54.627Z",
   "dataSource": "youtube-data-api-cache",
   "privateMetricsAvailable": false,
   "channels": [
@@ -638,11 +638,6 @@
   ],
   "history": [
     {
-      "date": "Oct 31",
-      "views": 10634,
-      "likes": 209
-    },
-    {
       "date": "Nov 1",
       "views": 10634,
       "likes": 209
@@ -849,6 +844,11 @@
     },
     {
       "date": "Dec 14",
+      "views": 10640,
+      "likes": 207
+    },
+    {
+      "date": "Dec 16",
       "views": 10640,
       "likes": 207
     }
