@@ -1,7 +1,199 @@
 {
-  "updatedAt": "2026-12-15T15:13:53.967Z",
+  "updatedAt": "2026-12-16T09:24:45.975Z",
   "maxItems": 1000,
   "items": [
+    {
+      "id": "2026-12-16-ai-1-show hn cv maker a local first job s",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 1,
+      "title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
+      "summary": "Fresh AI story with 6 Hacker News points and 0 comments at collection time.",
+      "signal": "6 points / 0 comments on Hacker News",
+      "source": "github.com",
+      "links": [
+        {
+          "label": "github.com",
+          "url": "https://github.com/Tibab222/cvMaker"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-2-gemini in chrome can now automatical",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 2,
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "TechCrunch",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0JQS1BnN0lrTkpzMFpSUjY0ZmlhdnR6MFUtTjlJZG5GaVJZQW9Cekt1RGhrSHdyUXN4NXlEVmQzaG0wU2tyZTdiMG45VFdVZ2t3QnE0OFU1Q0lVS0ttWlRkM01kQWJpUktfWUdlZ3NjRXJFX3I4Wi1oSmhObkF2VHNxQUZMTlBKdE1GbUIyaTd2ZU41czg4RUhxVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-3-enterprise signals",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 3,
+      "title": "Enterprise Signals",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "OpenAI",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb0pYT2E5MEduS2ViUE5jRXZMSUJ6akdkMnVCOVpTQUtKbXJUbzJvcjBkZzhabHhqSTJ4YlpEdlh3MjM2OHBpcG03bk80UHRYa2dBVlRR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-4-biggest upgrade to gemini live yet",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 4,
+      "title": "biggest upgrade to Gemini Live yet",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "blog.google",
+      "links": [
+        {
+          "label": "blog.google",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-5-ai use is accelerating so is the gap",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 5,
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "OpenAI",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-6-openai and moonshot partner to intro",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 6,
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prev...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "OpenAI",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lU1pxWHRaUmJRRXFqOHVpa0V2X1piOW1WaWJGakNvRlctN2JIdE5zeTA1ZVVpc2VZR1ptTFZOS1NsbmhYRUtvSVBqNXdxN1JveFB3elpsV0hLSEFYNG9rTnlXWUNzZ1VYNW93?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-7-ollive ai keeps agents in check with",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 7,
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "OpenAI",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NWlV3T2JOeUxkTTJOVXpmSmlhSjVlaEgyTnkwWWY4eW01N09wR29URENzRkE1MldVbVZ3MG9QYUtMXzd0cV9qSkh5NWs5akpaSExZSFhFb3pkakF3WnJrSWlXbXNaTkRKTHdJWGpMYjBja1MyWlg1dQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-8-how meesho lets ai clear low risk pu",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 8,
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "OpenAI",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ob2dzQkt5SUxET3RSTWpTQ3o3MXZaVVd0RFl0NEY5dzdLVVVjTzhBaUVEWTBobWJUNjhtRm5mUG1zMGttc0ZvMGhDODRYSF9fa2F0cHFSNTVWUkYyRGVJYUI4WWpQVGZCRVRoZklKbnFBWmZxdVFGVmN3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-9-apple homeview gets a major update c",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 9,
+      "title": "Apple HomeView gets a major update — ChatGPT, Claude, Gemini and more are c...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Tom's Guide",
+      "links": [
+        {
+          "label": "Tom's Guide",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb2FLdVNjRDdhb1dwZTFNTTQydC1XMkltRlBIV2NJOW5CcFp0UmxfX2Z5aGFyM1dJMlV4enFzRk1aWHNqZ2EzcWJadG1mNTZUazJ0SHdLSlV0d05IYkZnYmJMTTRUeU9XZS1uUHl2STl1ZjkzQmUyQU9wWDNpenJTZXhERkFQM1ZGMEFMUnBrZEdNQkNoZFlCTUJyak5zbWo0c2tnak90dF9XRHQ0MnJnWkYwUHhqZ3VnXzRXLVlUY3dDWVl1cXUwVUl1VVBnWDBvTldPODV0WQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-10-google launches gemini minis cute as",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 10,
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to h...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "TechCrunch",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlAtY19TdmplLW1CU3ZhYXpta2Q2RmNRZ2dOTW9pRDg4VGozb0tHWTB0c29DRXBFd3dlQlBIYUJPUGlqWGVGcWVKY1g2NzdiYV9sODVYOUxJeDBybmNsYVpBYm1rTjd6TU9WeE50aC1BekZKWTBfZGxNU29ULUVHMUFjOGNOb1pLYS16cWJmZVh1Q0psNlJIaGtLQlpmVElvOHVCSHVTd19uMUZMMlNVZW9VRDJxYTUxZW9UXzA0RTQ5NVYy?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-11-who s suing ai and who s signing lat",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 11,
+      "title": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for ...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Press Gazette",
+      "links": [
+        {
+          "label": "Press Gazette",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-12-openai business product trailed q4 r",
+      "date": "2026-12-16",
+      "type": "ai",
+      "number": 12,
+      "title": "OpenAI Business Product Trailed Q4 Revenue Goal by 42%, Report Says",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "TechRepublic",
+      "links": [
+        {
+          "label": "TechRepublic",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzN5WGRoRlhjeHdEckpkV2FkNkZiejBaZGNHV056TXZjYi1kVXBjcUZCNXU4THJaSHFvcVJQTkIzLU5feTFUVUQ2cEFVYnFRbUI3eHNHb3lvMnV6TFduTlpZeG9aOFpwR0NpSG9TVVM4dTVSNkpfdmlKbjlTeXdkeTA4S0ZtNlFz?oc=5"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-ai-1-meet skydive",
       "date": "2026-12-16",
@@ -115,38 +307,6 @@
       ]
     },
     {
-      "id": "2026-12-16-ai-8-openai and moonshot partner to intro",
-      "date": "2026-12-16",
-      "type": "ai",
-      "number": 8,
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prev...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "OpenAI",
-      "links": [
-        {
-          "label": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lU1pxWHRaUmJRRXFqOHVpa0V2X1piOW1WaWJGakNvRlctN2JIdE5zeTA1ZVVpc2VZR1ptTFZOS1NsbmhYRUtvSVBqNXdxN1JveFB3elpsV0hLSEFYNG9rTnlXWUNzZ1VYNW93?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-ai-9-biggest upgrade to gemini live yet",
-      "date": "2026-12-16",
-      "type": "ai",
-      "number": 9,
-      "title": "biggest upgrade to Gemini Live yet",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "blog.google",
-      "links": [
-        {
-          "label": "blog.google",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2026-12-16-ai-10-ultimate nano banana prompting guide",
       "date": "2026-12-16",
       "type": "ai",
@@ -243,26 +403,10 @@
       ]
     },
     {
-      "id": "2026-12-16-video-4-archaeologists have discovered an un",
+      "id": "2026-12-16-video-4-researchers solve 10 year mystery af",
       "date": "2026-12-16",
       "type": "video",
       "number": 4,
-      "title": "Archaeologists have discovered an unlooted tomb of an ancient Egyptian rule...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "www.unian.info",
-      "links": [
-        {
-          "label": "www.unian.info",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjgzd3JkUEZGSVZXT19RN3l5NzlYN0taR1FUS3hjVmxrR1NXVmJaVlV0RGx5TzFPRi1lS1h1SzdOaGlQYjh1a2NVZ05pTmRyd2xSQUpDMWFGRmN0V2MxSllCRzIxZDlPMl9xcmx3bm5lcmZGeERhNW1CbUxnb2g0ZkxWZXFsUjViemd0SEhxcEpFam9aU3VFNnBITVhtMHlG?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-video-5-researchers solve 10 year mystery af",
-      "date": "2026-12-16",
-      "type": "video",
-      "number": 5,
       "title": "Researchers Solve 10-Year Mystery After 8,000 Ancient Frog Bones Are Discov...",
       "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
       "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
@@ -275,18 +419,34 @@
       ]
     },
     {
-      "id": "2026-12-16-video-6-archaeology breakthrough as alexande",
+      "id": "2026-12-16-video-5-archaeologists have discovered an un",
+      "date": "2026-12-16",
+      "type": "video",
+      "number": 5,
+      "title": "Archaeologists have discovered an unlooted tomb of an ancient Egyptian rule...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "www.unian.info",
+      "links": [
+        {
+          "label": "www.unian.info",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjgzd3JkUEZGSVZXT19RN3l5NzlYN0taR1FUS3hjVmxrR1NXVmJaVlV0RGx5TzFPRi1lS1h1SzdOaGlQYjh1a2NVZ05pTmRyd2xSQUpDMWFGRmN0V2MxSllCRzIxZDlPMl9xcmx3bm5lcmZGeERhNW1CbUxnb2g0ZkxWZXFsUjViemd0SEhxcEpFam9aU3VFNnBITVhtMHlG?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-video-6-archaeologists excavating an ancient",
       "date": "2026-12-16",
       "type": "video",
       "number": 6,
-      "title": "Archaeology breakthrough as Alexander the Great tomb mystery 'solved' after...",
+      "title": "Archaeologists Excavating an Ancient Tunnel Network Discovered a Road That ...",
       "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
       "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Daily Express",
+      "source": "Popular Mechanics",
       "links": [
         {
-          "label": "Daily Express",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVVMWWZZZ2EzZFJ4OGxsdEVZajBhRjMwZDlIczVQV1htdHQ1bkI1Ty12T3dYa2RkZV9mcE1jMzM0X1YwM25lUHV6R2lnNWI1ZU9xanEtVTNDMUxhZjh4dTFMeGNLdjV5ZWVQalptM3FpdXRYN2t4T0JCZ0FDMHdMYUtYdnJSU3l4Wk5pYTIyRGc3cnZSZUR5U0dyNG1FUURXTW9hTUdYVHY3d3VlTHfSAbMBQVVfeXFMTmJfdlF1M1FEUVhTaE5uYnUyTTF3d0lzUlJaQy1GVTJBZ0FpSHJTczVVdFZVS1RsQWZTOUlfX3MwUndpbG40OUZUNkJlS044ZFV5WnJWWkZGMWNiNTRQUFVRa285eVhGSllZeUpCd2M0RTFESUllNUdsWnFPNHRYTXRLZjlXcTN6TDFyV1lsVHVHd0pRMjQ4SmV1UGJUXy1lbktaT0pZY3V3MDVzTlFMTXJNeFk?oc=5"
+          "label": "Popular Mechanics",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWRxbDR3RFh4ZHFJQmhJc3JhUTEwTzBrX1VBQmNTZjZpRGFYY3JNNkFEU0s5MFVOWXZNN2kwdmJqT1YxSXEybk80NzJhQ05SbV9KOGNmc2JKTGpJeGM3ZVloM3FINW05NmpueWJkMzlVTEl1NTM5UGM0M19oOHdoSjhsbFdwSVlSRUh3M3BHbVA?oc=5"
         }
       ]
     },
@@ -339,6 +499,22 @@
       ]
     },
     {
+      "id": "2026-12-16-video-6-archaeology breakthrough as alexande",
+      "date": "2026-12-16",
+      "type": "video",
+      "number": 6,
+      "title": "Archaeology breakthrough as Alexander the Great tomb mystery 'solved' after...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Daily Express",
+      "links": [
+        {
+          "label": "Daily Express",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVVMWWZZZ2EzZFJ4OGxsdEVZajBhRjMwZDlIczVQV1htdHQ1bkI1Ty12T3dYa2RkZV9mcE1jMzM0X1YwM25lUHV6R2lnNWI1ZU9xanEtVTNDMUxhZjh4dTFMeGNLdjV5ZWVQalptM3FpdXRYN2t4T0JCZ0FDMHdMYUtYdnJSU3l4Wk5pYTIyRGc3cnZSZUR5U0dyNG1FUURXTW9hTUdYVHY3d3VlTHfSAbMBQVVfeXFMTmJfdlF1M1FEUVhTaE5uYnUyTTF3d0lzUlJaQy1GVTJBZ0FpSHJTczVVdFZVS1RsQWZTOUlfX3MwUndpbG40OUZUNkJlS044ZFV5WnJWWkZGMWNiNTRQUFVRa285eVhGSllZeUpCd2M0RTFESUllNUdsWnFPNHRYTXRLZjlXcTN6TDFyV1lsVHVHd0pRMjQ4SmV1UGJUXy1lbktaT0pZY3V3MDVzTlFMTXJNeFk?oc=5"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-ai-2-as lausd curbs google ai tools paren",
       "date": "2026-12-14",
       "type": "ai",
@@ -371,22 +547,6 @@
       ]
     },
     {
-      "id": "2026-12-14-ai-4-who s suing ai and who s signing lat",
-      "date": "2026-12-14",
-      "type": "ai",
-      "number": 4,
-      "title": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for ...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Press Gazette",
-      "links": [
-        {
-          "label": "Press Gazette",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2026-12-14-ai-5-homeview s first big update lets you",
       "date": "2026-12-14",
       "type": "ai",
@@ -399,22 +559,6 @@
         {
           "label": "The Verge",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNlBvOW9kZEdmMjJYTU54NWFPbzFvMkhJdjZVM3dYZndaQURaYUpCTEMyeFhaVjhUb00tcHZJVXZhVk95eXEzQU5EOWl4SlFZWDBjV1hVM2hLZTEzYldFNENmUmtLNTRpb0tmRXZRUFhmRTFwNm1VSkVqUXZ3TjQxc3hSNjIwQ0Rvc3hQVWIwd3VjS3BoSG1XZGpudw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-ai-6-apple homeview gets a major update c",
-      "date": "2026-12-14",
-      "type": "ai",
-      "number": 6,
-      "title": "Apple HomeView gets a major update — ChatGPT, Claude, Gemini and more are c...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Tom's Guide",
-      "links": [
-        {
-          "label": "Tom's Guide",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb2FLdVNjRDdhb1dwZTFNTTQydC1XMkltRlBIV2NJOW5CcFp0UmxfX2Z5aGFyM1dJMlV4enFzRk1aWHNqZ2EzcWJadG1mNTZUazJ0SHdLSlV0d05IYkZnYmJMTTRUeU9XZS1uUHl2STl1ZjkzQmUyQU9wWDNpenJTZXhERkFQM1ZGMEFMUnBrZEdNQkNoZFlCTUJyak5zbWo0c2tnak90dF9XRHQ0MnJnWkYwUHhqZ3VnXzRXLVlUY3dDWVl1cXUwVUl1VVBnWDBvTldPODV0WQ?oc=5"
         }
       ]
     },
@@ -15855,150 +15999,6 @@
         {
           "label": "OpenAI",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iOG1jX2MydURESEhHYXluWGN1UXVoWTRPWEcxZmRaZkZNcnBTQ1VEazZ6V2dhSlFCdl9GX1lzWkZkVEo1LWtmc1lNOTRJVlJRTkRVN2gzLVFyUmtNeTViZlpnRVRyS1NOb3lB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-13-ai-10-rapidly scaling online storage to se",
-      "date": "2026-09-13",
-      "type": "ai",
-      "number": 10,
-      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "OpenAI",
-      "links": [
-        {
-          "label": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XMnIxNjBrMVh1OXY0VlNzWGlBTFZBU1dVMDdmLTVkVWo5TlJnTkFObzFzN1NOUEExUWl6ejl0Q0x1LV9fQmFoRVNUb2x3bW1DTVJZMjRBU3AyMy16ZlVkZWcxYlBnMFVfbWRBNTNjSUNmSEJWZ0NN?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-13-ai-12-openai reportedly blocks rival ai to",
-      "date": "2026-09-13",
-      "type": "ai",
-      "number": 12,
-      "title": "OpenAI reportedly blocks rival AI tools from advertising in ChatGPT",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Search Engine Land",
-      "links": [
-        {
-          "label": "Search Engine Land",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjBMSEh4MnBPQ1o3akl6NmdHZHlmSG1LQzBjM2s0akFxMmQ5OTZ3Wm5TZFZLdDdKOUlsWUtncGRMbHFKVExpcHJ4bDRDbzh4SXpxSlhDV2pxQXZuREtVTk5Od3pyNGU0Rlh0SDFpU3NJaDg5SVRkZ0EtblZjSGRBRmYtSU1xOWgxUGdVYTFIdTR6cjlYODAwX0IyeXRnYVdRRng1U3V3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-13-video-1-ancient egyptian tomb holding the ki",
-      "date": "2026-09-13",
-      "type": "video",
-      "number": 1,
-      "title": "Ancient Egyptian tomb holding the king's 'keeper of secrets' unearthed at S...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Live Science",
-      "links": [
-        {
-          "label": "Live Science",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdnJaRkRyTVhZT3FZa3BpYl9QVTQwRFREUU9mdmYyNnBQc1RpNEpzUXhJc3R3ZXo2aDE0b0FnOC1VbmgxdkxVWFhabWhGWjN3cWxpT05ta1cwV0phMGJELXlMZ0lwcFlVbjRoTHc0WjZlNTFaNzNna1l0ZlV4MEJZY25YZHBiR2FpNWtkR1hkdnVJang5YzhCY0k1MDdtcHdyaEVtR25fZGlXbnFFZ19Sd2x3Z2VTS09nVmdQLXM2eTdSOGF2MjVKRnRzTUttZW1QV1E?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-13-video-2-4 000 year old tomb of ancient egypt",
-      "date": "2026-09-13",
-      "type": "video",
-      "number": 2,
-      "title": "4,000-Year-Old Tomb of Ancient Egyptian ‘Keeper of the Secrets’ Discovered ...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "The Debrief",
-      "links": [
-        {
-          "label": "The Debrief",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjhiVjlzd1VMT0hmRmRrSHJNa18xdEVpR1ZzVXlESHhjLS1FRlFxTmJhTFc4dDFkMWlZenFSbUtrcU1aSkhtdmFaRklGelRBMnFhWUlidlRJM3VqWHlCLUNoYTQ1eno0NG1KVHFmMjlWT2JtVldrZG5UeGhOMld4YUVQZ1paancwcFA3cDVOWjJWbG5sdlVVS0w4ejN3YlRhOGVYS3F3eUJqdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-13-video-8-we might finally know how the pyrami",
-      "date": "2026-09-13",
-      "type": "video",
-      "number": 8,
-      "title": "We might finally know how the pyramids were built",
-      "summary": "This looks like a normal discovery until you ask the one question nobody can fully answer.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "BBC Science Focus Magazine",
-      "links": [
-        {
-          "label": "BBC Science Focus Magazine",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50aU9ZNGprVzdJVFEzZVJXTEdrUlpUa1E5eVlkT0RHbHNVcHJtalJFMTktWEhrakR6cU95S2w2RVh0aEV3WkFRcVhQd3JJZEw0YXJQeVhxNU1va01hdEl4cEV0UkNlTC05NFMtZEpvOGtFU0c0ejBV?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-12-ai-1-detecting and countering misuse of a",
-      "date": "2026-09-12",
-      "type": "ai",
-      "number": 1,
-      "title": "Detecting and countering misuse of AI: September 2026",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Anthropic",
-      "links": [
-        {
-          "label": "Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBeTNVQy1tcnZPVW9SM3drbmxGN1UxRktiY3JfLW9rMDdIMm9SOUd3b3RJNHpSRXVzS1JKckctcFUyZHpNTVE3aEtWVFhka3o3UmlLUzk1ZEs3dUhyVmRJYVctb0IyN1JuNDB6N0hZdTR2TWJTVXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-12-ai-5-historic nyt v openai copyright batt",
-      "date": "2026-09-12",
-      "type": "ai",
-      "number": 5,
-      "title": "Historic NYT v. OpenAI copyright battle heats up",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Axios",
-      "links": [
-        {
-          "label": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aVGd4WGZ5QkpFRXBfdXpKWG5PSGtPY0xDVDhJQTk3Zm1RbjQta0cyMGVvZzJQMnBPTjlPNEYyVjZvQjdRSmpwaWltYjEtUHM1a0pVS0dnU3RGNVJ4VkRrYXVzS0dmbmNBNkUyVEFpQVUwbVAxazVDbHZncw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-12-ai-7-where is gemini 3 5 pro the case of ",
-      "date": "2026-09-12",
-      "type": "ai",
-      "number": 7,
-      "title": "Where is Gemini 3.5 Pro? The case of the missing AI model.",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Mashable",
-      "links": [
-        {
-          "label": "Mashable",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2aTNiejdCUW45NDE1Vmp5OWt2VHptYnA5dnlYUHdRczh4Y0lPLVBwV0tyeFhjOXlkN2FqTWFESzFnVVQ1aGVnRWFycDZDSy0xeVFRUURWRmtwZ3JqX0NDc09ZVHd0d1dxTmx6Zm1B?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-12-ai-8-gpt 6 astra the next generation in i",
-      "date": "2026-09-12",
-      "type": "ai",
-      "number": 8,
-      "title": "GPT-6 Astra: The next generation in intelligence for work",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "OpenAI",
-      "links": [
-        {
-          "label": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CMVNUYU5VZ0ZwQm56OGo4bVhKSmtEU1dLT01wR0hmbzE2ektwRS1LNnVqRkVha3ZzLXJyVE9GdHpMREM5dnRXS1Q2MHJoNGV3RFVLZ3VvZ3dwcGphbnI2RWx4dnFBMWM0Zmc?oc=5"
         }
       ]
     }

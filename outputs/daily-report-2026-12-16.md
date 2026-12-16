@@ -48,21 +48,7 @@ Date: 2026-12-16
 - Best for: curiosity
 - Confidence score: 8.5/10
 
-#### 4. Archaeologists have discovered an unlooted tomb of an ancient Egyptian rule...
-- Title: "Archaeologists have discovered an unlooted tomb of an ancient Egyptian rule..."
-- Bucket: Archaeology mystery
-- Source links:
-  - [www.unian.info](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjgzd3JkUEZGSVZXT19RN3l5NzlYN0taR1FUS3hjVmxrR1NXVmJaVlV0RGx5TzFPRi1lS1h1SzdOaGlQYjh1a2NVZ05pTmRyd2xSQUpDMWFGRmN0V2MxSllCRzIxZDlPMl9xcmx3bm5lcmZGeERhNW1CbUxnb2g0ZkxWZXFsUjViemd0SEhxcEpFam9aU3VFNnBITVhtMHlG?oc=5)
-  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=Archaeologists%20have%20discovered%20an%20unlooted%20tomb%20of%20an%20ancient%20Egyptian%20rule...%20mystery%20shorts)
-- Date/recency: Mon, 14 Dec 2026 07:21:00 GMT
-- Engagement signal: Fresh public news pickup; use YouTube search link to verify current video traction before filming.
-- Why it is trending or likely to perform: Archaeologists have discovered an unlooted tomb of an ancient Egyptian ruler: there is nothing like it anywhere in the world is recent, specific, and has a built-in curiosity gap.
-- 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
-- Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
-- Best for: curiosity
-- Confidence score: 8.3/10
-
-#### 5. Researchers Solve 10-Year Mystery After 8,000 Ancient Frog Bones Are Discov...
+#### 4. Researchers Solve 10-Year Mystery After 8,000 Ancient Frog Bones Are Discov...
 - Title: "Researchers Solve 10-Year Mystery After 8,000 Ancient Frog Bones Are Discov..."
 - Bucket: Archaeology mystery
 - Source links:
@@ -74,17 +60,31 @@ Date: 2026-12-16
 - 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
 - Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
 - Best for: curiosity
-- Confidence score: 8.0/10
+- Confidence score: 8.3/10
 
-#### 6. Archaeology breakthrough as Alexander the Great tomb mystery 'solved' after...
-- Title: "Archaeology breakthrough as Alexander the Great tomb mystery 'solved' after..."
+#### 5. Archaeologists have discovered an unlooted tomb of an ancient Egyptian rule...
+- Title: "Archaeologists have discovered an unlooted tomb of an ancient Egyptian rule..."
 - Bucket: Archaeology mystery
 - Source links:
-  - [Daily Express](https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVVMWWZZZ2EzZFJ4OGxsdEVZajBhRjMwZDlIczVQV1htdHQ1bkI1Ty12T3dYa2RkZV9mcE1jMzM0X1YwM25lUHV6R2lnNWI1ZU9xanEtVTNDMUxhZjh4dTFMeGNLdjV5ZWVQalptM3FpdXRYN2t4T0JCZ0FDMHdMYUtYdnJSU3l4Wk5pYTIyRGc3cnZSZUR5U0dyNG1FUURXTW9hTUdYVHY3d3VlTHfSAbMBQVVfeXFMTmJfdlF1M1FEUVhTaE5uYnUyTTF3d0lzUlJaQy1GVTJBZ0FpSHJTczVVdFZVS1RsQWZTOUlfX3MwUndpbG40OUZUNkJlS044ZFV5WnJWWkZGMWNiNTRQUFVRa285eVhGSllZeUpCd2M0RTFESUllNUdsWnFPNHRYTXRLZjlXcTN6TDFyV1lsVHVHd0pRMjQ4SmV1UGJUXy1lbktaT0pZY3V3MDVzTlFMTXJNeFk?oc=5)
-  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=Archaeology%20breakthrough%20as%20Alexander%20the%20Great%20tomb%20mystery%20'solved'%20after...%20mystery%20shorts)
-- Date/recency: Sun, 13 Dec 2026 07:29:00 GMT
+  - [www.unian.info](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjgzd3JkUEZGSVZXT19RN3l5NzlYN0taR1FUS3hjVmxrR1NXVmJaVlV0RGx5TzFPRi1lS1h1SzdOaGlQYjh1a2NVZ05pTmRyd2xSQUpDMWFGRmN0V2MxSllCRzIxZDlPMl9xcmx3bm5lcmZGeERhNW1CbUxnb2g0ZkxWZXFsUjViemd0SEhxcEpFam9aU3VFNnBITVhtMHlG?oc=5)
+  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=Archaeologists%20have%20discovered%20an%20unlooted%20tomb%20of%20an%20ancient%20Egyptian%20rule...%20mystery%20shorts)
+- Date/recency: Mon, 14 Dec 2026 07:21:00 GMT
 - Engagement signal: Fresh public news pickup; use YouTube search link to verify current video traction before filming.
-- Why it is trending or likely to perform: Archaeology breakthrough as Alexander the Great tomb mystery 'solved' after 2,200 years is recent, specific, and has a built-in curiosity gap.
+- Why it is trending or likely to perform: Archaeologists have discovered an unlooted tomb of an ancient Egyptian ruler: there is nothing like it anywhere in the world is recent, specific, and has a built-in curiosity gap.
+- 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
+- Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
+- Best for: curiosity
+- Confidence score: 8.0/10
+
+#### 6. Archaeologists Excavating an Ancient Tunnel Network Discovered a Road That ...
+- Title: "Archaeologists Excavating an Ancient Tunnel Network Discovered a Road That ..."
+- Bucket: Archaeology mystery
+- Source links:
+  - [Popular Mechanics](https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWRxbDR3RFh4ZHFJQmhJc3JhUTEwTzBrX1VBQmNTZjZpRGFYY3JNNkFEU0s5MFVOWXZNN2kwdmJqT1YxSXEybk80NzJhQ05SbV9KOGNmc2JKTGpJeGM3ZVloM3FINW05NmpueWJkMzlVTEl1NTM5UGM0M19oOHdoSjhsbFdwSVlSRUh3M3BHbVA?oc=5)
+  - [YouTube search for Shorts angle](https://www.youtube.com/results?search_query=Archaeologists%20Excavating%20an%20Ancient%20Tunnel%20Network%20Discovered%20a%20Road%20That%20...%20mystery%20shorts)
+- Date/recency: Wed, 09 Dec 2026 13:30:00 GMT
+- Engagement signal: Fresh public news pickup; use YouTube search link to verify current video traction before filming.
+- Why it is trending or likely to perform: Archaeologists Excavating an Ancient Tunnel Network Discovered a Road That Shouldn't Have Been There is recent, specific, and has a built-in curiosity gap.
 - 30-second hook angle: "Something buried for centuries is back in the news, and the unanswered detail is the hook."
 - Suggested visuals: Source headline, map/photo context, timeline overlay, one zoomed-in clue, comment-style question.
 - Best for: curiosity
@@ -134,77 +134,57 @@ Date: 2026-12-16
 
 ## Section 2: AI News and AI Video Trends
 
-### 1. Meet Skydive
-- Headline/title: Meet Skydive
+### 1. Show HN: CV Maker – a local-first job search app that works with Claude (MCP)
+- Headline/title: Show HN: CV Maker – a local-first job search app that works with Claude (MCP)
+- Source/platform: github.com
+- Source link: [github.com](https://github.com/Tibab222/cvMaker)
+- Date/recency: 2026-12-15
+- Short summary: Fresh AI story with 6 Hacker News points and 0 comments at collection time.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: 6 points / 0 comments on Hacker News
+- Category: AI news trend
+
+### 2. Gemini in Chrome can now automatically apply saved AI skills
+- Headline/title: Gemini in Chrome can now automatically apply saved AI skills
+- Source/platform: TechCrunch
+- Source link: [TechCrunch](https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0JQS1BnN0lrTkpzMFpSUjY0ZmlhdnR6MFUtTjlJZG5GaVJZQW9Cekt1RGhrSHdyUXN4NXlEVmQzaG0wU2tyZTdiMG45VFdVZ2t3QnE0OFU1Q0lVS0ttWlRkM01kQWJpUktfWUdlZ3NjRXJFX3I4Wi1oSmhObkF2VHNxQUZMTlBKdE1GbUIyaTd2ZU41czg4RUhxVQ?oc=5)
+- Date/recency: Thu, 10 Dec 2026 18:49:39 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 3. Enterprise Signals
+- Headline/title: Enterprise Signals
 - Source/platform: OpenAI
-- Source link: [OpenAI](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5)
-- Date/recency: Mon, 14 Dec 2026 16:47:37 GMT
+- Source link: [OpenAI](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb0pYT2E5MEduS2ViUE5jRXZMSUJ6akdkMnVCOVpTQUtKbXJUbzJvcjBkZzhabHhqSTJ4YlpEdlh3MjM2OHBpcG03bk80UHRYa2dBVlRR?oc=5)
+- Date/recency: Wed, 16 Dec 2026 05:28:07 GMT
 - Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
 - Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
 - Engagement signal if available: Public news/RSS pickup
 - Category: AI news trend
 
-### 2. UPDATE: Parents seek court order to remove Gemini AI from Google’s educatio...
-- Headline/title: UPDATE: Parents seek court order to remove Gemini AI from Google’s educatio...
-- Source/platform: EdSource
-- Source link: [EdSource](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS2w2LTlMbDV1aG5pWl9Ha3JoQ0oyT05BNlg2VDNkM0ZxNXNZbXl6Tm1qQnFUTEhIbk9GUEdwY2NOQkpFSU9oNk93bXlnM1FGX1VtTVNybVF2WHdzY0NqN2tzSjhaaXdpOUJTZ2VBRldyWGhxbURycFVZV0E0ZmhxdkM2Rmk2d0g0dEtvSnNSMm1QaEdKRjlWRnA2WGRQTlYycW96WWJtNy03dWs?oc=5)
-- Date/recency: Tue, 08 Dec 2026 22:52:03 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 3. Meet the new Gemini agent, built to stay steps ahead
-- Headline/title: Meet the new Gemini agent, built to stay steps ahead
+### 4. biggest upgrade to Gemini Live yet
+- Headline/title: biggest upgrade to Gemini Live yet
 - Source/platform: blog.google
-- Source link: [blog.google](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5)
-- Date/recency: Mon, 14 Dec 2026 17:04:09 GMT
+- Source link: [blog.google](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5)
+- Date/recency: Wed, 16 Dec 2026 09:02:37 GMT
 - Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
 - Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
 - Engagement signal if available: Public news/RSS pickup
 - Category: AI news trend
 
-### 4. Google overhauls its Gemini AI agent to better compete with Muse and Dots
-- Headline/title: Google overhauls its Gemini AI agent to better compete with Muse and Dots
-- Source/platform: CNBC
-- Source link: [CNBC](https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5)
-- Date/recency: Mon, 14 Dec 2026 17:00:01 GMT
+### 5. AI use is accelerating. So is the gap between companies.
+- Headline/title: AI use is accelerating. So is the gap between companies.
+- Source/platform: OpenAI
+- Source link: [OpenAI](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5)
+- Date/recency: Tue, 15 Dec 2026 14:03:53 GMT
 - Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
 - Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
 - Engagement signal if available: Public news/RSS pickup
 - Category: AI news trend
 
-### 5. Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini
-- Headline/title: Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini
-- Source/platform: Bloomberg.com
-- Source link: [Bloomberg.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb01IVDZEbzRudlg1WVFwWDk1VkF3WlZjOHVqM2JxYlZHM3pQZmRtelFYYUY1d3VuZzhIRnd5QmtvTnNub2tVcnFacHV4ekdpV1NUc1A5TEZ1TnE5a0FVdS1sd1hxcGd5dVhXSm5aOVlKdzRPaWd4MDJIbzltNjc5NHh1N0xYV0xFLVRsQW9rR1J2TXhvSnAzMlpyaEJvR1lfTGF1VVZsNjFJZGNOS2c?oc=5)
-- Date/recency: Tue, 08 Dec 2026 20:33:46 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 6. Gemini vs. ChatGPT: Choose an AI Assistant for Your Business (2026)
-- Headline/title: Gemini vs. ChatGPT: Choose an AI Assistant for Your Business (2026)
-- Source/platform: Shopify
-- Source link: [Shopify](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PWW5rNGJLZE9BdFNpNUhtSGRPSE5jdXNoR19kSzJhQTJoUExSYkt4dkptSE9xdkw5Q0Zyc01QVnh5NHdndzFzR1g0WktCVFZDckVHUVlDOA?oc=5)
-- Date/recency: Thu, 10 Dec 2026 08:00:00 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 7. Google takes on Meta’s Muse with Gemini AI assistant
-- Headline/title: Google takes on Meta’s Muse with Gemini AI assistant
-- Source/platform: Semafor
-- Source link: [Semafor](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQWktcGNzTDFUeHU5ZmtVbUxjLWk5VGFmeUpwVE13Sm5ndC0xUHZWQW8ySVBRdGlLYTc3NnRJUVpHZTQ3VTBWN19kRlRQZWs4akdEUUZOWWNVbTQwekhhVWVDcmk5SEpYMVVvLWI0TFo2QTdUbEYtS1Fnd2RTdmJCNThheU5VdmJubEJsZTBBaU03Tm9zN2hwbWVn?oc=5)
-- Date/recency: Mon, 14 Dec 2026 17:00:00 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 8. OpenAI and Moonshot partner to introduce earlier interventions to help prev...
+### 6. OpenAI and Moonshot partner to introduce earlier interventions to help prev...
 - Headline/title: OpenAI and Moonshot partner to introduce earlier interventions to help prev...
 - Source/platform: OpenAI
 - Source link: [OpenAI](https://news.google.com/rss/articles/CBMia0FVX3lxTE1lU1pxWHRaUmJRRXFqOHVpa0V2X1piOW1WaWJGakNvRlctN2JIdE5zeTA1ZVVpc2VZR1ptTFZOS1NsbmhYRUtvSVBqNXdxN1JveFB3elpsV0hLSEFYNG9rTnlXWUNzZ1VYNW93?oc=5)
@@ -214,41 +194,61 @@ Date: 2026-12-16
 - Engagement signal if available: Public news/RSS pickup
 - Category: AI news trend
 
-### 9. biggest upgrade to Gemini Live yet
-- Headline/title: biggest upgrade to Gemini Live yet
-- Source/platform: blog.google
-- Source link: [blog.google](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5)
-- Date/recency: Mon, 14 Dec 2026 17:07:13 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 10. ultimate Nano Banana prompting guide
-- Headline/title: ultimate Nano Banana prompting guide
-- Source/platform: Google Cloud
-- Source link: [Google Cloud](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDBucE9UeFE1YmlYSFNieFJ4M3d3NllId2dXWHFDeDJzSGlVSlJlcEZXb3k1RkN1TU5kaG5DSkR5aldqcVNUVlUwdDlLUVBVYXdRQXRPRTdsd0wtdzNkSmVfVHQ2djROTEVuenpyQXEtcjZEZ3hOSlJRRUxrenBaM1BoRlBFVFYxM1d1am1GWjkwN3FJVG5fb0lJVC0xak1H?oc=5)
-- Date/recency: Wed, 09 Dec 2026 08:00:00 GMT
-- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
-- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
-- Engagement signal if available: Public news/RSS pickup
-- Category: AI news trend
-
-### 11. How teams across MIXI build software with Codex
-- Headline/title: How teams across MIXI build software with Codex
+### 7. Ollive AI keeps agents in check with the Decisions API and Codex
+- Headline/title: Ollive AI keeps agents in check with the Decisions API and Codex
 - Source/platform: OpenAI
-- Source link: [OpenAI](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40Qi1LbEYzc293QjVDWElKMndVLU5nTElXS3JzaEFBQ1dVam80dmVHYmlzby1KRXZnYlBNb0hJWFZBTW5Tcks0eElPLXJGTUJLSXVRUndzcnd6eFVPU1JVNW9COEhzcDA?oc=5)
-- Date/recency: Mon, 14 Dec 2026 23:26:15 GMT
+- Source link: [OpenAI](https://news.google.com/rss/articles/CBMieEFVX3lxTE9NWlV3T2JOeUxkTTJOVXpmSmlhSjVlaEgyTnkwWWY4eW01N09wR29URENzRkE1MldVbVZ3MG9QYUtMXzd0cV9qSkh5NWs5akpaSExZSFhFb3pkakF3WnJrSWlXbXNaTkRKTHdJWGpMYjBja1MyWlg1dQ?oc=5)
+- Date/recency: Tue, 15 Dec 2026 00:44:15 GMT
 - Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
 - Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
 - Engagement signal if available: Public news/RSS pickup
 - Category: AI news trend
 
-### 12. At CodeRabbit, a designer turns ideas into software with Codex
-- Headline/title: At CodeRabbit, a designer turns ideas into software with Codex
+### 8. How Meesho lets AI clear low-risk pull requests
+- Headline/title: How Meesho lets AI clear low-risk pull requests
 - Source/platform: OpenAI
-- Source link: [OpenAI](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMXo2NERCWlh6ZG51Rk9vV0hNYW41UjgzbDJpTlRQM2MwRC1GbXd6Wm5nSFlYaGtYTVBlT0RFelNHRGlnSjB3aHg0NDQwTGsxczBRaDlVdmJTZ3RlTkFPdGhZRmdYaUFQVWZfZENnYkg0NVZaMVRnV3ktX0FRZ1IwTWM4WnFMZ2M?oc=5)
-- Date/recency: Mon, 14 Dec 2026 18:28:12 GMT
+- Source link: [OpenAI](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ob2dzQkt5SUxET3RSTWpTQ3o3MXZaVVd0RFl0NEY5dzdLVVVjTzhBaUVEWTBobWJUNjhtRm5mUG1zMGttc0ZvMGhDODRYSF9fa2F0cHFSNTVWUkYyRGVJYUI4WWpQVGZCRVRoZklKbnFBWmZxdVFGVmN3?oc=5)
+- Date/recency: Tue, 15 Dec 2026 17:16:37 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 9. Apple HomeView gets a major update — ChatGPT, Claude, Gemini and more are c...
+- Headline/title: Apple HomeView gets a major update — ChatGPT, Claude, Gemini and more are c...
+- Source/platform: Tom's Guide
+- Source link: [Tom's Guide](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb2FLdVNjRDdhb1dwZTFNTTQydC1XMkltRlBIV2NJOW5CcFp0UmxfX2Z5aGFyM1dJMlV4enFzRk1aWHNqZ2EzcWJadG1mNTZUazJ0SHdLSlV0d05IYkZnYmJMTTRUeU9XZS1uUHl2STl1ZjkzQmUyQU9wWDNpenJTZXhERkFQM1ZGMEFMUnBrZEdNQkNoZFlCTUJyak5zbWo0c2tnak90dF9XRHQ0MnJnWkYwUHhqZ3VnXzRXLVlUY3dDWVl1cXUwVUl1VVBnWDBvTldPODV0WQ?oc=5)
+- Date/recency: Fri, 11 Dec 2026 12:17:14 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 10. Google launches Gemini minis, cute assistants like Dots and Muse meant to h...
+- Headline/title: Google launches Gemini minis, cute assistants like Dots and Muse meant to h...
+- Source/platform: TechCrunch
+- Source link: [TechCrunch](https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlAtY19TdmplLW1CU3ZhYXpta2Q2RmNRZ2dOTW9pRDg4VGozb0tHWTB0c29DRXBFd3dlQlBIYUJPUGlqWGVGcWVKY1g2NzdiYV9sODVYOUxJeDBybmNsYVpBYm1rTjd6TU9WeE50aC1BekZKWTBfZGxNU29ULUVHMUFjOGNOb1pLYS16cWJmZVh1Q0psNlJIaGtLQlpmVElvOHVCSHVTd19uMUZMMlNVZW9VRDJxYTUxZW9UXzA0RTQ5NVYy?oc=5)
+- Date/recency: Wed, 09 Dec 2026 14:30:00 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 11. Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for ...
+- Headline/title: Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for ...
+- Source/platform: Press Gazette
+- Source link: [Press Gazette](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5)
+- Date/recency: Thu, 10 Dec 2026 08:00:00 GMT
+- Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
+- Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
+- Engagement signal if available: Public news/RSS pickup
+- Category: AI news trend
+
+### 12. OpenAI Business Product Trailed Q4 Revenue Goal by 42%, Report Says
+- Headline/title: OpenAI Business Product Trailed Q4 Revenue Goal by 42%, Report Says
+- Source/platform: TechRepublic
+- Source link: [TechRepublic](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzN5WGRoRlhjeHdEckpkV2FkNkZiejBaZGNHV056TXZjYi1kVXBjcUZCNXU4THJaSHFvcVJQTkIzLU5feTFUVUQ2cEFVYnFRbUI3eHNHb3lvMnV6TFduTlpZeG9aOFpwR0NpSG9TVVM4dTVSNkpfdmlKbjlTeXdkeTA4S0ZtNlFz?oc=5)
+- Date/recency: Tue, 15 Dec 2026 20:43:15 GMT
 - Short summary: Fresh AI story from public news/RSS sources collected for today's dashboard.
 - Why it matters: Use this as a simple explainer topic for MittiMic: what changed, who it affects, and one practical example.
 - Engagement signal if available: Public news/RSS pickup
