@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:24:46.566Z",
+  "updatedAt": "2026-12-17T01:40:53.268Z",
   "dataSource": "youtube-data-api-cache",
   "privateMetricsAvailable": false,
   "channels": [
@@ -479,7 +479,7 @@
       "subscribers": 1,
       "totalViews": 163,
       "videoCount": 10,
-      "views28d": 163,
+      "views28d": 166,
       "likes28d": 9,
       "watchHours28d": null,
       "videos": [
@@ -550,8 +550,8 @@
           "thumbnail": "https://i.ytimg.com/vi/oamwaZdHd4g/mqdefault.jpg",
           "publishedAt": "2026-06-14",
           "duration": "0:29",
-          "views": 10,
-          "viewsDelta1d": 0,
+          "views": 13,
+          "viewsDelta1d": 3,
           "likes": 0,
           "likesDelta1d": 0,
           "status": "Public",
@@ -846,6 +846,11 @@
       "date": "Dec 16",
       "views": 10640,
       "likes": 207
+    },
+    {
+      "date": "Dec 17",
+      "views": 10640,
+      "likes": 207
     }
   ],
   "weeklyHistory": [
@@ -876,6 +881,11 @@
     },
     {
       "date": "Days 36-42",
+      "views": 10640,
+      "likes": 207
+    },
+    {
+      "date": "Days 43-43",
       "views": 10640,
       "likes": 207
     }
