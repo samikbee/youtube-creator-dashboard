@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:40:53.268Z",
+  "updatedAt": "2026-12-18T00:08:39.270Z",
   "dataSource": "youtube-data-api-cache",
   "privateMetricsAvailable": false,
   "channels": [
@@ -14,7 +14,7 @@
       "totalViews": 10477,
       "videoCount": 35,
       "views28d": 9622,
-      "likes28d": 198,
+      "likes28d": 199,
       "watchHours28d": null,
       "videos": [
         {
@@ -251,8 +251,8 @@
           "duration": "0:36",
           "views": 289,
           "viewsDelta1d": 0,
-          "likes": 6,
-          "likesDelta1d": 0,
+          "likes": 7,
+          "likesDelta1d": 1,
           "status": "Public",
           "topic": "World Mystery",
           "isPublicData": true
@@ -477,7 +477,7 @@
       "url": "https://www.youtube.com/@MittiMic",
       "topic": "AI News",
       "subscribers": 1,
-      "totalViews": 163,
+      "totalViews": 166,
       "videoCount": 10,
       "views28d": 166,
       "likes28d": 9,
@@ -551,7 +551,7 @@
           "publishedAt": "2026-06-14",
           "duration": "0:29",
           "views": 13,
-          "viewsDelta1d": 3,
+          "viewsDelta1d": 0,
           "likes": 0,
           "likesDelta1d": 0,
           "status": "Public",
@@ -637,11 +637,6 @@
     }
   ],
   "history": [
-    {
-      "date": "Nov 2",
-      "views": 10634,
-      "likes": 209
-    },
     {
       "date": "Nov 3",
       "views": 10634,
@@ -851,6 +846,11 @@
       "date": "Dec 17",
       "views": 10640,
       "likes": 207
+    },
+    {
+      "date": "Dec 18",
+      "views": 10643,
+      "likes": 208
     }
   ],
   "weeklyHistory": [
@@ -886,8 +886,8 @@
     },
     {
       "date": "Days 43-43",
-      "views": 10640,
-      "likes": 207
+      "views": 10643,
+      "likes": 208
     }
   ]
 }
