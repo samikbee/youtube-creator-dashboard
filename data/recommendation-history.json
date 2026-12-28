@@ -1,12 +1,44 @@
 {
-  "updatedAt": "2026-12-27T00:18:46.153Z",
+  "updatedAt": "2026-12-28T00:31:17.793Z",
   "maxItems": 1000,
   "items": [
     {
-      "id": "2026-12-27-ai-1-openai tightens controls after emplo",
-      "date": "2026-12-27",
+      "id": "2026-12-28-ai-1-openai resumes testing model that wr",
+      "date": "2026-12-28",
       "type": "ai",
       "number": 1,
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "The Verge",
+      "links": [
+        {
+          "label": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-2-openai won t reveal its jony ive des",
+      "date": "2026-12-28",
+      "type": "ai",
+      "number": 2,
+      "title": "OpenAI won’t reveal its Jony Ive-designed hardware until 2027—but job listi...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Fortune",
+      "links": [
+        {
+          "label": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hPdGN5U1NSMTJpLXlmNUVyRmxoQ1VlVW1zSkROZ3J5RXI1VWNLQmRxTnVUWl9obHdjZ2hrRXduTTk5RngzaWdJMkJMUlVwc0NkWV9ucG94VmNad05UQU90aTMzOGtPQzFCQ01qV1ppRTNaOWt0Sk8ySHl2QjlnaUlndw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-3-openai tightens controls after emplo",
+      "date": "2026-12-28",
+      "type": "ai",
+      "number": 3,
       "title": "OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorize...",
       "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
       "signal": "Public news/RSS pickup",
@@ -19,18 +51,290 @@
       ]
     },
     {
-      "id": "2026-12-27-ai-2-openai won t reveal its jony ive des",
-      "date": "2026-12-27",
+      "id": "2026-12-28-ai-4-new chatgpt for financial services g",
+      "date": "2026-12-28",
       "type": "ai",
-      "number": 2,
-      "title": "OpenAI won’t reveal its Jony Ive-designed hardware until 2027—but job listi...",
+      "number": 4,
+      "title": "new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
       "signal": "Public news/RSS pickup",
-      "source": "Fortune",
+      "source": "OpenAI",
       "links": [
         {
-          "label": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hPdGN5U1NSMTJpLXlmNUVyRmxoQ1VlVW1zSkROZ3J5RXI1VWNLQmRxTnVUWl9obHdjZ2hrRXduTTk5RngzaWdJMkJMUlVwc0NkWV9ucG94VmNad05UQU90aTMzOGtPQzFCQ01qV1ppRTNaOWt0Sk8ySHl2QjlnaUlndw?oc=5"
+          "label": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-5-anthropic stock extends losses after",
+      "date": "2026-12-28",
+      "type": "ai",
+      "number": 5,
+      "title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of pro...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Yahoo Finance",
+      "links": [
+        {
+          "label": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-6-judge appears skeptical of pentagon ",
+      "date": "2026-12-28",
+      "type": "ai",
+      "number": 6,
+      "title": "Judge appears skeptical of Pentagon arguments in legal fight over Anthropic...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "links": [
+        {
+          "label": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFFmS0tuRHY2cGZRaFRneEUwZUJzY2lmU0RiUm9YWjdGcjBqbHczcl82ZGdYS3hrNmxPLVM4WUZkeEViUThqZnBmXzFmb0std1ktckZyT3pXckZOVXJqTGZkMlZTS2s2UUlsRHVZQTNpdHlhQ0hBdHo0dWNGTGJHQ2xscGZrY3VUOVB3QU5POGtVRUVEc01EV0NsSFZVako5OVlia19PSGNMTmhsNndaaGl30gG3AUFVX3lxTE1rdlpUT192RDFETTA4cThDWVljVHl0QUpfNEN2OFpOSk9nTXVfWkQ0N2JtT2RialZOU3B2ZWxNUkt1NVl4SWY0VHRMeHRPaWI1SU9Zc1RtWkphSXVfT0ZNa28zSTE4clFRVEI1ZlJadGJwcW1ZOTVNa1hXSG91REpZaElCbW5fdTkzbTdOSFFDa2k4X1dDUVEybTN3dWhYMXJZTHV4d2ZmaV8xUWlJVHN0TGxUMmJncw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-7-openai says it halted eim1 after age",
+      "date": "2026-12-28",
+      "type": "ai",
+      "number": 7,
+      "title": "OpenAI Says It Halted EIM1 After Agents Pursued Own Goals",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Emergent",
+      "links": [
+        {
+          "label": "Emergent",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3ZFV3X2ZIYlhEelJ4VHdOVkZYdExtaUNObU9CTzdqd1hkWkJ4QmhiRi1PMmc4UDlvc0tMeFBJZi1GbENBTTNLZEpNVENCRHJYLUFmSFc1dElUQW4yVkt6SlNFQmpSSEgtNGM1RVFHbFhoY3FFUHlr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-8-i thought i knew which ai chatbots w",
+      "date": "2026-12-28",
+      "type": "ai",
+      "number": 8,
+      "title": "I thought I knew which AI chatbots were best – then I tested 8 of them",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "ZDNET",
+      "links": [
+        {
+          "label": "ZDNET",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zV3A0V1BLZGtpb1UtNzQyRUkzUjRJX0NGdTlsdUx2X1J6WmMwUm05LWZQMEpXaEE4blFDejNuckJXQmJxbnd4S21lYUViYnAwd2xGSkhUaktJZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-9-gemini 4 cuts notebook hallucination",
+      "date": "2026-12-28",
+      "type": "ai",
+      "number": 9,
+      "title": "Gemini 4 Cuts Notebook Hallucinations 93%, Google Says",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "shattered.io",
+      "links": [
+        {
+          "label": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHR6bmNfZF94cl9QQ0czUmRrOTNXT254VVA1NlVGUDAyWWV1Z2duMXdyVHF0dVhBaEhwN2Y0SUtFV2N4VW1CUGZKQVhtSG9EczNyZlBVal9yZmY4SUN0WjNMZnpsZlluNktHby11R25tUlBUNi00a1N5MVhsOHRGak90UGxYaHJkZkNJODZ5b0tsY3JCeFUtZ2twQlBGZllK?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-10-openai voyager gives select firms ea",
+      "date": "2026-12-28",
+      "type": "ai",
+      "number": 10,
+      "title": "OpenAI Voyager Gives Select Firms Early Access to GPT-Ada",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "Emergent",
+      "links": [
+        {
+          "label": "Emergent",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PcjJFazFHbDUwMVZyd1dmUDJVd244VzEtMGZaVnAtZDJjSzJXcHY2NDRRSVM1amFzZjlESVdTTVpzTlN5TmJyUTdzTGw4UXVNTFdOQTJMZVgwc01aWGlfZXJWN1FRTWlqMmFnTnRQaElnbnhxTnRVT2kyT0xkZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-11-openai vs anthropic s new ai rules 4",
+      "date": "2026-12-28",
+      "type": "ai",
+      "number": 11,
+      "title": "OpenAI vs. Anthropic’s New AI Rules: 41 Model Pauses, 2,048-Agent Cap & Cla...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "theoptimist.news",
+      "links": [
+        {
+          "label": "theoptimist.news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CbGpuTTlmVzJDb0ZFTHFHWk1JM1gtQm9LbXdiQ1Ftem5WTi0wdFNrelVvdUV6YUs5MFkyaURmUVdKTFE3dTVhZ0tXM0xuZ2JhWnB1Ti1nUmdvdU53VHFIZ2otTjBkRU1wcG5oRkV4OHlTd1dpbHhV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-12-boris cherny says humanity is enteri",
+      "date": "2026-12-28",
+      "type": "ai",
+      "number": 12,
+      "title": "Boris Cherny Says Humanity Is Entering a Software Singularity as Anthropic’...",
+      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
+      "signal": "Public news/RSS pickup",
+      "source": "TradingView",
+      "links": [
+        {
+          "label": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR0VLLVRIOUNlY01NQWN6TFpIMVpOOXk2bU15SlJyN29Oc3M5c1RvSnp2aGhELXZqemdNUXhYd0lrLUhUWjNBVWU5aktnRDBESVZveWh5bTB5UmdoVkNXOXFLaUxhTlRIT24xdzdCbTI1VDlaM1Fzb1ZtY2YwbDcwMGlNQnJYYWRNc0RHYXFNYjRFWTFJUVpHamxaV2ZteF9sdUhXTHd2OUtNVk5uOVpGZWp0QlotTXJWQjlQdDVzTHZhNFRlclJrQVBLOVRzZXdzU3drVTZBeW12Vk55N3hrTlg1U2RHWlV5V1R6LUpNM25qVzZUQk9zVg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-video-1-archaeologists uncover a 3 800 year ",
+      "date": "2026-12-28",
+      "type": "video",
+      "number": 1,
+      "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Science Daily",
+      "links": [
+        {
+          "label": "Science Daily",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2N05WdTlwbWduazlwVWs3WlZaREJCOVh1QlFadUtPd0thbExBOGpVV3pvM185TGIwSkZsdUY3ZlY4Z3JlYUV6Uk0tYUl1ekx1VjlkdHVzRnpyZTdLWkctM21aYkVPYmphd1lYNjh1dw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-video-2-fifteen fascinating finds revealed i",
+      "date": "2026-12-28",
+      "type": "video",
+      "number": 2,
+      "title": "Fifteen Fascinating Finds Revealed in 2026, From an Unopened Wardrobe in Po...",
+      "summary": "This looks like a normal discovery until you ask the one question nobody can fully answer.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Smithsonian Magazine",
+      "links": [
+        {
+          "label": "Smithsonian Magazine",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNel83Tl96V0d6bVA3S1I1azA5bkJoSjlDbUpQRWRaY1JGQklXNEFNZzFva2N2S3JUU0tyS0xncFJhRF9ZWkZnUXg4SnZNRnVtZl9hNENxZG5CTjlrQU00ZENBZHpHbnhfblB1SE1sX0N1NXBsdGs5TWlaWnBYdncwSDZ5RlBRSEM1dzJTT1RvYUVIRTVuUEtLNlhybzdZWmZlQW1lMGxfZExfcEFEcGV6LVhQY2NQV2lXUWR6SF9JaGJvMmVVSFE1VkJNRlhfTktNSDB5NTVvSXRJRkZCYk9YLTlvYjJyYWc3Q3dxNU1ZdDA5MjRMMnRGOW42cw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-video-3-for 2 000 years no one could find al",
+      "date": "2026-12-28",
+      "type": "video",
+      "number": 3,
+      "title": "For 2,000 Years, No One Could Find Alexander the Great’s Tomb. These Iron-C...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Popular Mechanics",
+      "links": [
+        {
+          "label": "Popular Mechanics",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYXk1NFpQcmVCU21hN1BIdDZVMjR1UU5MVjB3WXg0d0p5UkptZ0pteUdVNGFDMDI0MS03cU5sNlBNUjZmd08yWWdBTGdvZ1BBNi1EWHNmYjRQci1tTm5aUktOdDZIaHctaE94SW15NGppeVY0N0Z4bWhHTUd0U2lNYlU0TldSOE5LeDRZeW1ZNmN4N0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-video-4-a tomb belonging to a son of ramesse",
+      "date": "2026-12-28",
+      "type": "video",
+      "number": 4,
+      "title": "A tomb belonging to a son of Ramesses II has been found in Egypt – the disc...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Українські Національні Новини (УНН)",
+      "links": [
+        {
+          "label": "Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWGVwbFlEQUxhM2MzQXpHalRpUnNGZ3pMWktBODNCc05yTWZDa0htRDVSZnVPY0xFRVJzbG4yRG0tc2lfYzhqUDBval9WVmNkR255Mi1ZT1hYMGNMZHJVeU9OT2I3NUxDdUx1cmR5ekN5c1ZSZHdFWkdEa29fVnZ0YVV3U2YwSTkxcDVsNnl3amxfN1hRR0tkbllUZ3pQVnVpVklTYy1HTUdGa2pybkdaNTNXMl9mNV9WYnBDQ2NMcGZleTlCNUcycVdmMlFHTWVrRGw5RWVBNlQtYUhEOHfSAdwBQVVfeXFMTnRRWTY2QVhBRnA0ZWRna3hzQnFmYXRGWUNsRnB3OERBY1lkdlZBZUJFU0tRWjJTQkM5RTMzZ2R1cDJDRXMtbmdKVFpIejlpVk1sVEcwUTJMVnNFNWV1bkRVRE9lQ2JnRTJzM3pDNE1QRGtJamdvaWhXNkZVYVNwLTI2SmpmWkxPX0VPWkJ2TzE4WkZMZmVZSVdYeWQybU90SUNlWWEzYVFuNndwUnU4ZFR4NG5VSUljLXdVZ08xbkx2RkZmeElnVmkxR2xGVHNTOWpTV09yLTVwTlk1WA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-video-5-new york times archaeologists in egy",
+      "date": "2026-12-28",
+      "type": "video",
+      "number": 5,
+      "title": "New York Times. . Archaeologists in Egypt have unveiled a 3,200-year-old bu...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Facebook",
+      "links": [
+        {
+          "label": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeG1ULWUyZ3FWMmE2VWExNVY3S2RXblV4ZENHUlFIOThRbjFoUldkY2ZKUlI1bVNJQmhzckJzQWx4QXNuSkt3MzBMdWtMNTdIajI0cnozX1pJcVF2TUNlY3E0YXhselM1dWI1QVNHT1YwMUp2Ujg2OEtwQk94QmJrSXNEcm5Ud0kzdGlIZjJlcVM5aWZERENsQ2F3YTNsY3dkYXA5WmU2N2NOVkR6a1c0U1VYMzFseDJQY0hUUks2WQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-video-6-egyptian archaeologists find sarcoph",
+      "date": "2026-12-28",
+      "type": "video",
+      "number": 6,
+      "title": "Egyptian archaeologists find sarcophagi linked to prince who restored ancie...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Reuters",
+      "links": [
+        {
+          "label": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzY5dWRPZlZiWDExM2JlUzVCZVl4YTlsQ1FKSEIwOU44bU5SMEpGa29ZRFN4Tjd3bW5aXzhrcGF3Zi0xV0lwb2EySFJHTnRfZDBIeG56UVlLY0dsbEpCY0Q5S2VQSlZld05kRkY2VlZOU0U5VVBaWElmYzBNSFdCb1BudjA3cVFwVF9LZGoyUHJDdmJ5S1hiSEFKalpXUVVBMGNYcjI2ci1Kd0M0VmVmNHB6bmxkOGV3Q1E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-video-7-absolutely spectacular 3 200 year ol",
+      "date": "2026-12-28",
+      "type": "video",
+      "number": 7,
+      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in ...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "Live Science",
+      "links": [
+        {
+          "label": "Live Science",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSEQ4V2hDU1A0UmdTZlVrcGpLYUFEZy0wcjlCZDJHMXFtanhLVHAzOGp1ZEFPeGxKR1ZGbTNUWUdjUmJzOWtRaVJRM1hCZDZLaFB3V1RrTDRoUms5Wk9YVE1GLUR0LVNuUG1LaHI1aFUyZWxYSW5zVHNCUzg4WURpOW52TGh0RmNBdTlyT2xoQnpsOHF5Z3VIUEVLem1kdG9TZlNQeWRqdFpDLWFSVzRrcDFlREczODN4REFLd2NKdWl1WE54VzVGQ3RjRFZERzA5?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-video-8-tomb of ramses ii s son found in saq",
+      "date": "2026-12-28",
+      "type": "video",
+      "number": 8,
+      "title": "Tomb of Ramses II's Son Found in Saqqara, With 3,200-Year-Old Granite Sarco...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "ScienceAlert",
+      "links": [
+        {
+          "label": "ScienceAlert",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRnNlcXRyVnhhbnNNNHFGNzNVWUc4ZnZhbG9aNHJqdWpOdk9OSzIyQTU5TF8zVWlqTXExWTlDMnBBLVVLb1k1MlZZbHM2MkkxeFVlaTIyUFllWTlINFhYS1FVNlFMWFAtYkNZVUJKNHhyTUtBWGxzNVVxZzc0c2FKd0o3eHNleVBpSjdldjVtM2R2MHdwQnRDZk1HRWJBb0hXN1VwQ0lhNzdhZjg2Mk4tRVVfbjJMczhWQi1RbE93?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-video-9-archaeologists unearth sarcophagi li",
+      "date": "2026-12-28",
+      "type": "video",
+      "number": 9,
+      "title": "Archaeologists unearth sarcophagi linked to family of Pharaoh ID’d as Moses...",
+      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
+      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
+      "source": "New York Post",
+      "links": [
+        {
+          "label": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDlITFJROUR5MVdPSklkcHh4N0l4a0hKemhaeUp2YzFldUpIMmFTSFE2dFlyLU5xUHAwdjNDMGVSc0ZmU2dpdEdoX2xDaDV4VFIwR2VQeVdKQVJiMVF0T3h6SDU2X3RCQWFpZVJiX1FjMTczRGxZdVBKYTZLSlZyS0RnMWJUVzluZV9EU19Mei1SbkV6OGFUVHNpcGlEa09wMW5oQnpMcDV3SzNBMWc?oc=5"
         }
       ]
     },
@@ -51,22 +355,6 @@
       ]
     },
     {
-      "id": "2026-12-27-ai-4-new chatgpt for financial services g",
-      "date": "2026-12-27",
-      "type": "ai",
-      "number": 4,
-      "title": "new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "OpenAI",
-      "links": [
-        {
-          "label": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2026-12-27-ai-5-introducing gpt 6 sol and luna",
       "date": "2026-12-27",
       "type": "ai",
@@ -79,22 +367,6 @@
         {
           "label": "OpenAI",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-ai-6-anthropic stock extends losses after",
-      "date": "2026-12-27",
-      "type": "ai",
-      "number": 6,
-      "title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of pro...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Yahoo Finance",
-      "links": [
-        {
-          "label": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5"
         }
       ]
     },
@@ -191,134 +463,6 @@
         {
           "label": "Cybersecurity Insiders",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNkl5ZF9aeEZQS2FIRWZSa2RrbGx1TXotZkZiWnBKc1paUmpNOEtxTk5jcUZyYzBKeTlBbW5kYXJvNnh4Y0lRelp2WnV4NVVMUjJnZmZhbkdlMk9XUVRseU00R0EzY2pkY0RXV2dfTDBqYXRLNEdJckVjWjdBSlA2VmpvR3FVMXhBQ0Q4TDBRTjJBMVUtNWRVZXVqQ0RMeTRjYlhaVWFVUXpLT3I1R3pQb21EYUIyRmZqM05Jd0dHLXRKQzVqUmZJ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-video-1-fifteen fascinating finds revealed i",
-      "date": "2026-12-27",
-      "type": "video",
-      "number": 1,
-      "title": "Fifteen Fascinating Finds Revealed in 2026, From an Unopened Wardrobe in Po...",
-      "summary": "This looks like a normal discovery until you ask the one question nobody can fully answer.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Smithsonian Magazine",
-      "links": [
-        {
-          "label": "Smithsonian Magazine",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNel83Tl96V0d6bVA3S1I1azA5bkJoSjlDbUpQRWRaY1JGQklXNEFNZzFva2N2S3JUU0tyS0xncFJhRF9ZWkZnUXg4SnZNRnVtZl9hNENxZG5CTjlrQU00ZENBZHpHbnhfblB1SE1sX0N1NXBsdGs5TWlaWnBYdncwSDZ5RlBRSEM1dzJTT1RvYUVIRTVuUEtLNlhybzdZWmZlQW1lMGxfZExfcEFEcGV6LVhQY2NQV2lXUWR6SF9JaGJvMmVVSFE1VkJNRlhfTktNSDB5NTVvSXRJRkZCYk9YLTlvYjJyYWc3Q3dxNU1ZdDA5MjRMMnRGOW42cw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-video-2-for 2 000 years no one could find al",
-      "date": "2026-12-27",
-      "type": "video",
-      "number": 2,
-      "title": "For 2,000 Years, No One Could Find Alexander the Great’s Tomb. These Iron-C...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Popular Mechanics",
-      "links": [
-        {
-          "label": "Popular Mechanics",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYXk1NFpQcmVCU21hN1BIdDZVMjR1UU5MVjB3WXg0d0p5UkptZ0pteUdVNGFDMDI0MS03cU5sNlBNUjZmd08yWWdBTGdvZ1BBNi1EWHNmYjRQci1tTm5aUktOdDZIaHctaE94SW15NGppeVY0N0Z4bWhHTUd0U2lNYlU0TldSOE5LeDRZeW1ZNmN4N0E?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-video-3-a tomb belonging to a son of ramesse",
-      "date": "2026-12-27",
-      "type": "video",
-      "number": 3,
-      "title": "A tomb belonging to a son of Ramesses II has been found in Egypt – the disc...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Українські Національні Новини (УНН)",
-      "links": [
-        {
-          "label": "Українські Національні Новини (УНН)",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWGVwbFlEQUxhM2MzQXpHalRpUnNGZ3pMWktBODNCc05yTWZDa0htRDVSZnVPY0xFRVJzbG4yRG0tc2lfYzhqUDBval9WVmNkR255Mi1ZT1hYMGNMZHJVeU9OT2I3NUxDdUx1cmR5ekN5c1ZSZHdFWkdEa29fVnZ0YVV3U2YwSTkxcDVsNnl3amxfN1hRR0tkbllUZ3pQVnVpVklTYy1HTUdGa2pybkdaNTNXMl9mNV9WYnBDQ2NMcGZleTlCNUcycVdmMlFHTWVrRGw5RWVBNlQtYUhEOHfSAdwBQVVfeXFMTnRRWTY2QVhBRnA0ZWRna3hzQnFmYXRGWUNsRnB3OERBY1lkdlZBZUJFU0tRWjJTQkM5RTMzZ2R1cDJDRXMtbmdKVFpIejlpVk1sVEcwUTJMVnNFNWV1bkRVRE9lQ2JnRTJzM3pDNE1QRGtJamdvaWhXNkZVYVNwLTI2SmpmWkxPX0VPWkJ2TzE4WkZMZmVZSVdYeWQybU90SUNlWWEzYVFuNndwUnU4ZFR4NG5VSUljLXdVZ08xbkx2RkZmeElnVmkxR2xGVHNTOWpTV09yLTVwTlk1WA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-video-4-new york times archaeologists in egy",
-      "date": "2026-12-27",
-      "type": "video",
-      "number": 4,
-      "title": "New York Times. . Archaeologists in Egypt have unveiled a 3,200-year-old bu...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Facebook",
-      "links": [
-        {
-          "label": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeG1ULWUyZ3FWMmE2VWExNVY3S2RXblV4ZENHUlFIOThRbjFoUldkY2ZKUlI1bVNJQmhzckJzQWx4QXNuSkt3MzBMdWtMNTdIajI0cnozX1pJcVF2TUNlY3E0YXhselM1dWI1QVNHT1YwMUp2Ujg2OEtwQk94QmJrSXNEcm5Ud0kzdGlIZjJlcVM5aWZERENsQ2F3YTNsY3dkYXA5WmU2N2NOVkR6a1c0U1VYMzFseDJQY0hUUks2WQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-video-5-egyptian archaeologists find sarcoph",
-      "date": "2026-12-27",
-      "type": "video",
-      "number": 5,
-      "title": "Egyptian archaeologists find sarcophagi linked to prince who restored ancie...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Reuters",
-      "links": [
-        {
-          "label": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzY5dWRPZlZiWDExM2JlUzVCZVl4YTlsQ1FKSEIwOU44bU5SMEpGa29ZRFN4Tjd3bW5aXzhrcGF3Zi0xV0lwb2EySFJHTnRfZDBIeG56UVlLY0dsbEpCY0Q5S2VQSlZld05kRkY2VlZOU0U5VVBaWElmYzBNSFdCb1BudjA3cVFwVF9LZGoyUHJDdmJ5S1hiSEFKalpXUVVBMGNYcjI2ci1Kd0M0VmVmNHB6bmxkOGV3Q1E?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-video-6-tomb of ramses ii s son found in saq",
-      "date": "2026-12-27",
-      "type": "video",
-      "number": 6,
-      "title": "Tomb of Ramses II's Son Found in Saqqara, With 3,200-Year-Old Granite Sarco...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "ScienceAlert",
-      "links": [
-        {
-          "label": "ScienceAlert",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRnNlcXRyVnhhbnNNNHFGNzNVWUc4ZnZhbG9aNHJqdWpOdk9OSzIyQTU5TF8zVWlqTXExWTlDMnBBLVVLb1k1MlZZbHM2MkkxeFVlaTIyUFllWTlINFhYS1FVNlFMWFAtYkNZVUJKNHhyTUtBWGxzNVVxZzc0c2FKd0o3eHNleVBpSjdldjVtM2R2MHdwQnRDZk1HRWJBb0hXN1VwQ0lhNzdhZjg2Mk4tRVVfbjJMczhWQi1RbE93?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-video-7-archaeologists unearth sarcophagi li",
-      "date": "2026-12-27",
-      "type": "video",
-      "number": 7,
-      "title": "Archaeologists unearth sarcophagi linked to family of Pharaoh ID’d as Moses...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "New York Post",
-      "links": [
-        {
-          "label": "New York Post",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDlITFJROUR5MVdPSklkcHh4N0l4a0hKemhaeUp2YzFldUpIMmFTSFE2dFlyLU5xUHAwdjNDMGVSc0ZmU2dpdEdoX2xDaDV4VFIwR2VQeVdKQVJiMVF0T3h6SDU2X3RCQWFpZVJiX1FjMTczRGxZdVBKYTZLSlZyS0RnMWJUVzluZV9EU19Mei1SbkV6OGFUVHNpcGlEa09wMW5oQnpMcDV3SzNBMWc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-video-8-absolutely spectacular 3 200 year ol",
-      "date": "2026-12-27",
-      "type": "video",
-      "number": 8,
-      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in ...",
-      "summary": "Something buried for centuries is back in the news, and the unanswered detail is the hook.",
-      "signal": "Fresh public news pickup; use YouTube search link to verify current video traction before filming.",
-      "source": "Live Science",
-      "links": [
-        {
-          "label": "Live Science",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSEQ4V2hDU1A0UmdTZlVrcGpLYUFEZy0wcjlCZDJHMXFtanhLVHAzOGp1ZEFPeGxKR1ZGbTNUWUdjUmJzOWtRaVJRM1hCZDZLaFB3V1RrTDRoUms5Wk9YVE1GLUR0LVNuUG1LaHI1aFUyZWxYSW5zVHNCUzg4WURpOW52TGh0RmNBdTlyT2xoQnpsOHF5Z3VIUEVLem1kdG9TZlNQeWRqdFpDLWFSVzRrcDFlREczODN4REFLd2NKdWl1WE54VzVGQ3RjRFZERzA5?oc=5"
         }
       ]
     },
@@ -463,22 +607,6 @@
         {
           "label": "Emergent",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWpYVkpSQy1oUTF2SHpxTnhpSzJsU2xLaUpXMlRjRVlnMUdYLUljamxBRE1RRE9vSjdVWlpGQlpGZjhpdU1ranB5SnNzRnhmeUNjSk1aWWRlR0NJSFktWkFSTmRjNHVMSURobWc5TWRQSWdUVEhLa2Z5RURfU1kxajFaTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-ai-12-openai vs anthropic s new ai rules 4",
-      "date": "2026-12-26",
-      "type": "ai",
-      "number": 12,
-      "title": "OpenAI vs. Anthropic’s New AI Rules: 41 Model Pauses, 2,048-Agent Cap & Cla...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "theoptimist.news",
-      "links": [
-        {
-          "label": "theoptimist.news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CbGpuTTlmVzJDb0ZFTHFHWk1JM1gtQm9LbXdiQ1Ftem5WTi0wdFNrelVvdUV6YUs5MFkyaURmUVdKTFE3dTVhZ0tXM0xuZ2JhWnB1Ti1nUmdvdU53VHFIZ2otTjBkRU1wcG5oRkV4OHlTd1dpbHhV?oc=5"
         }
       ]
     },
@@ -5519,22 +5647,6 @@
         {
           "label": "DefenseScoop",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDU2bHV0enVHZzk2WFpNMnhYX1hiNGZQNW1HYkdCck9VTW9UX1FRVzl1aVlXd2M0eFRiUWF1RldJcWNPUUtUVUl2TmMxbHBoQUQ0bXNTejN3c0FGekhoUzVSR2dQcnh3YnVJZERLLW41S2RwQ0F1MEVRS2pnN0xwSW12eU1paTg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-ai-5-judge appears skeptical of pentagon ",
-      "date": "2026-11-27",
-      "type": "ai",
-      "number": 5,
-      "title": "Judge appears skeptical of Pentagon arguments in legal fight over Anthropic...",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "links": [
-        {
-          "label": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFFmS0tuRHY2cGZRaFRneEUwZUJzY2lmU0RiUm9YWjdGcjBqbHczcl82ZGdYS3hrNmxPLVM4WUZkeEViUThqZnBmXzFmb0std1ktckZyT3pXckZOVXJqTGZkMlZTS2s2UUlsRHVZQTNpdHlhQ0hBdHo0dWNGTGJHQ2xscGZrY3VUOVB3QU5POGtVRUVEc01EV0NsSFZVako5OVlia19PSGNMTmhsNndaaGl30gG3AUFVX3lxTE1rdlpUT192RDFETTA4cThDWVljVHl0QUpfNEN2OFpOSk9nTXVfWkQ0N2JtT2RialZOU3B2ZWxNUkt1NVl4SWY0VHRMeHRPaWI1SU9Zc1RtWkphSXVfT0ZNa28zSTE4clFRVEI1ZlJadGJwcW1ZOTVNa1hXSG91REpZaElCbW5fdTkzbTdOSFFDa2k4X1dDUVEybTN3dWhYMXJZTHV4d2ZmaV8xUWlJVHN0TGxUMmJncw?oc=5"
         }
       ]
     },
@@ -15887,118 +15999,6 @@
         {
           "label": "blog.google",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVk52TllfMkhZN0x1WEkzV3duTUN3dEhabi1OU3FUUm9BeXBGZzF1cG4zd1NibnNrVHplRHhrU0R3UUlDZ1c0S0IzeWE5RkJBU3BERWMtWk51cm1XeE96Umc1bUFCalpBTEt6SDJ4aTM0TzJuWUZHQTFCVXE2STB5N2paUUNscDhUaEc3Yw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-25-ai-2-google says its gemini ai model hack",
-      "date": "2026-09-25",
-      "type": "ai",
-      "number": 2,
-      "title": "Google says its Gemini AI model hacked three other companies",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "The Guardian",
-      "links": [
-        {
-          "label": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85VF8ycUc0clZxaXpqd0pVQlROek9HT1pQZ3NVYzg1ekpCdHZocmZtRGZCMm5HOUdNejF3QlBoVjFnNEdZSFFRTnVLZWQ0d3hEcmY3Y3h1aWFoUHlWakRIbTRGNDZLLW5pSXljX2J6eXp1bWJxV2I3d01jSjA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-25-ai-3-tapestry to sell via google s gemini",
-      "date": "2026-09-25",
-      "type": "ai",
-      "number": 3,
-      "title": "Tapestry to sell via Google’s Gemini app, AI Mode",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Retail Dive",
-      "links": [
-        {
-          "label": "Retail Dive",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXREbE9hSE1abF85QjVfeUNIamNRWXdqX0VrOWE0Yy1ERGxhazY0Qmx1eG12NnB3QWV3NURDbnFLYXFiUXI3a1hxVkFkMGh4YzhnMVlCMjdpbzFxUUU2MkpWZUNEQ1lmYkFYSWlzb0pfNDNlOUNFellzRjg4S2NrbDI3cXlTYkQzT24w?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-25-ai-4-a i industry s new worry liability e",
-      "date": "2026-09-25",
-      "type": "ai",
-      "number": 4,
-      "title": "A.I. Industry’s New Worry: ‘Liability Exposure’",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "The New York Times",
-      "links": [
-        {
-          "label": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdGt5enpFT2RsRkhORHdHai1BNDZvTFp6WmVydS1CbVVqRDEwY0VsZnZJNzdWblhuVkNtSnJKNmE2Nkpia0F5QjNpOFFMZ1lfcHN1bUxQNU41MmVZbkZhSmMza0NVNnEwTkhBbE52V1FJOGlaMU13aHJLMnFra0dtWVBn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-25-ai-5-who s suing ai and who s signing lat",
-      "date": "2026-09-25",
-      "type": "ai",
-      "number": 5,
-      "title": "Who’s suing AI and who’s signing latest: OpenAI signs first India deals",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "Press Gazette",
-      "links": [
-        {
-          "label": "Press Gazette",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-25-ai-6-airbnb widens access to gpt 6 astra ",
-      "date": "2026-09-25",
-      "type": "ai",
-      "number": 6,
-      "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "OpenAI",
-      "links": [
-        {
-          "label": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JX21aTWVHSG9paXFVQ0hiajZqU095SWY3YVhRbzNPSWZmRWFYSXREY3NRTUp0U283dGhyTjVCUXdtNl9kUzZIeU1JbjhzdUtFRGhpREdZRQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-25-ai-7-anyone can make stunning hd videos w",
-      "date": "2026-09-25",
-      "type": "ai",
-      "number": 7,
-      "title": "Anyone can make stunning HD videos with Gemini Omni in Google Vids",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "blog.google",
-      "links": [
-        {
-          "label": "blog.google",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnNJNVpNRmFXYi01NzlvMFZBSDUxSXZuLTNDTm4zNGpCcjd1aUlNUkktc19sdndCYnMzS0tOVFRYZnp0TS1uLU1qRVRGeTRDenpYYlRUal9vYXFLY1VDMFBQeTE5U3VOZGFpUkN1WWVOQzhVSGhUYkxxd2N4MFRFN2RMclZ2eTFGWUZXWkFucU5DZ1U?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-25-ai-8-chatgpt ads expands to southeast asi",
-      "date": "2026-09-25",
-      "type": "ai",
-      "number": 8,
-      "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
-      "summary": "Fresh AI story from public news/RSS sources collected for today's dashboard.",
-      "signal": "Public news/RSS pickup",
-      "source": "OpenAI",
-      "links": [
-        {
-          "label": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kRFFhNDJrSUZUWmtDYnlqaXBCemhTVkdJb093MnRhZWpXQU9zenZsSG9zQWhMbXExWGUyZEd3eE9NRktQdkFncE9VQ2o3OWswdU05clNqcVltV1ZHOHFUd0dXeng0SnVlUFlZNy1Lb2dkRE9iQXc?oc=5"
         }
       ]
     }
